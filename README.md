@@ -1,12 +1,12 @@
 # 碩論文獻管理｜5G / 6G 低姿態四埠背蓋 MIMO 天線
 
-共 36 篇，按引用優先順序分類。GitHub 會直接顯示本頁；登入授權帳號即可跨裝置查看。**目前原始 PDF 尚未上傳，請先使用 DOI 官方出版頁連結（部分需要學校授權）。** 待將完整 ZIP 內的 `01_Research Papers` 資料夾上傳到儲存庫根目錄後，所有「原文 PDF」連結才會生效。
+共 39 篇，按引用優先順序分類。已核對 GitHub 中 39 份 PDF 檔案路徑。點擊原文 PDF 或 DOI 閱讀；實際存取仍依儲存庫權限與出版社授權。2026/12/15 新增三篇 6G 上中頻核心文獻。1.1 前言暫不列引用，正式引用從 1.2 文獻探討開始。
 
 另附 [HTML 管理介面](index.html)（下載後可在瀏覽器開啟，含搜尋與篩選）。GitHub 私人儲存庫不直接執行 HTML；本 README 是可直接在線閱讀的主要介面。
 
 此資料庫包含校園授權下載的論文，僅供本人合法研究使用。請保持儲存庫為 Private，不要公開全文。
 
-A：核心推薦（12 篇）｜B：輔助引用（16 篇）｜C：備用（8 篇）
+A：核心推薦（15 篇）｜B：輔助引用（16 篇）｜C：備用（8 篇）
 
 識別碼 Pxx 並非正式引用編號。頁碼以 PDF 第一頁為 1。
 
@@ -16,6 +16,9 @@ A：核心推薦（12 篇）｜B：輔助引用（16 篇）｜C：備用（8 篇
 
 | 文獻（作者／年份） | 引用原因 | 建議位置 | 原文 |
 |---|---|---|---|
+| **Wideband 4-Port Patch Antenna Module Based Compact 8-Port Two-Module Antenna for 6G Upper Mid-Band 8 × 4 Device MIMO With Enhanced Spectral Efficiency**<br>2024 · Wong et al. · 6G／背蓋四埠寬頻 · P39 | 直接比較低姿態四埠貼片模組的尺寸、阻抗頻寬與隔離度；可引用短路金屬壁雙模共振及低介電常數空氣層的展頻機制。 | 文獻回顧、設計原理、性能比較（1.2.2、1.2.3、2.2、2.5） | [原文 PDF](01_Research%20Papers/Wideband_4-Port_Patch_Antenna_Module_Based_Compact_8-Port_Two-Module_Antenna_for_6G_Upper_Mid-Band_8__4_Device_MIMO_With_Enhanced_Spectral_Efficiency.pdf) · [DOI](https://doi.org/10.1109/ACCESS.2024.3419549) |
+| **Upper Mid-Band Low-Profile Linear Four-Antenna Module and Its MIMO Performance for 6G Mobile Device Applications**<br>2025 · Wong et al. · 6G／線型四埠 · P40 | 比較 1 × 4 線型與 2 × 2 四天線配置、180° 與 90° 旋轉排列的差異，可支持背蓋空間配置及降低輻射相關性之討論。 | 文獻回顧、設計原理、性能比較（1.2.2、1.2.3、2.5） | [原文 PDF](01_Research%20Papers/Upper_Mid-Band_Low-Profile_Linear_Four-Antenna_Module_and_Its_MIMO_Performance_for_6G_Mobile_Device_Applications.pdf) · [DOI](https://doi.org/10.1109/ACCESS.2025.3640691) |
+| **Low-Profile Compact 8-Port MIMO Antenna Module and Its 1 × 2 Array for 6G 16 × 8 Device MIMO Application**<br>2023 · Wong et al. · 6G／背蓋八埠雙極化 · P41 | 支持手機背蓋高密度多埠整合與極多接收天線輔助 MIMO（ERA-aided MIMO）的研究背景；可比較四埠與八埠模組的空間利用及極化多樣性。 | 文獻回顧、設計原理、性能比較（1.2.1、1.2.2、1.2.3、2.5） | [原文 PDF](01_Research%20Papers/Low-Profile_Compact_8-Port_MIMO_Antenna_Module_and_Its_1__2_Array_for_6G_16__8_Device_MIMO_Application.pdf) · [DOI](https://doi.org/10.1109/ACCESS.2023.3338731) |
 | **Low-Profile Four-Port MIMO Antenna Module Based 16-Port Closely-Spaced 2 × 2 Module Array for 6G Upper Mid-Band Mobile Devices**<br>2023 · Wong et al. · 6G／背蓋四埠 · P25 | 與本研究 40 × 40 × 0.9 mm³ 的地板及高度最接近，可作主要結構基準；支持低姿態四埠模組及 6G 高階 MIMO 的研究動機。 | 緒論、設計原理、性能比較 | [原文 PDF](01_Research%20Papers/Low-Profile%20Four-Port%20MIMO%20Antenna%20Module%20Based%2016-Port%20Closely-Spaced%202%20%C3%97%202%20Module%20Array%20for%206G%20Upper%20Mid-Band%20Mobile%20Devices.pdf) · [DOI](https://doi.org/10.1109/ACCESS.2023.3322730) |
 | **Hybrid MIMO Antennas Comprising Ultra-Wideband Frame Conjoined Two-Antenna Elements in 3.3-8.4 GHz and Low-Profile Backcover Four-Antenna Module in 6.425-8.4 GHz for 5G/6G Smartphones**<br>2025 · Wong et al. · 6G／背蓋四埠 · P22 | 最直接支持 5G／6G 混合配置及上中頻寬頻需求；比較 B4A 的頻寬、尺寸與雙共振結構。 | 緒論、設計原理、性能比較 | [原文 PDF](01_Research%20Papers/Hybrid%20MIMO%20Antennas%20Comprising%20Ultra-Wideband%20Frame%20Conjoined%20Two-Antenna%20Elements%20in%203.3-8.4%20GHz%20and%20Low-Profile%20Backcover%20Four-Antenna%20Module%20in%206.425-8.4%20GHz%20for%205G%EF%BC%8F6G%20Smartphones.pdf) · [DOI](https://doi.org/10.1109/ACCESS.2025.3573721) |
 | **Shared-Radiator Wideband Grounded Patch Antenna Pair With Bending Slot for Mobile Terminals**<br>2024 · Tian et al. · 地層／隔離／匹配 · P32 | 你的地層參數 Rp=0.6、Np=12、Ws=0.4、Ls=1.6 與該圖相同，應核對並交代借鑑來源；亦可說明電磁耦合抵消、匹配電路及 SMA 焊盤安排。 | 設計原理、結構演進 | [原文 PDF](01_Research%20Papers/Shared-Radiator%20Wideband%20Grounded%20Patch%20Antenna%20Pair%20With%20Bending%20Slot%20for%20Mobile%20Terminals.pdf) · [DOI](https://doi.org/10.1109/TAP.2023.3338780) |
@@ -64,6 +67,42 @@ A：核心推薦（12 篇）｜B：輔助引用（16 篇）｜C：備用（8 篇
 | **Frequency-Reconfigurable Microstrip Patch-Slot Antenna**<br>2013 · Majid et al. · 可重構／槽 · P20 | 若討論主動調諧的未來工作，或槽長影響共振的例子，可引用。 | 延伸方向（備用） | [原文 PDF](01_Research%20Papers/Frequency-Reconfigurable%20Microstrip%20Patch-Slot%20Antenna.pdf) · [DOI](https://doi.org/10.1109/LAWP.2013.2245293) |
 
 ## 逐篇研究成果與引用注意事項
+
+### Wideband 4-Port Patch Antenna Module Based Compact 8-Port Two-Module Antenna for 6G Upper Mid-Band 8 × 4 Device MIMO With Enhanced Spectral Efficiency
+
+2024 · Wong et al. · 6G／背蓋四埠寬頻 · P39
+
+[原文 PDF](01_Research%20Papers/Wideband_4-Port_Patch_Antenna_Module_Based_Compact_8-Port_Two-Module_Antenna_for_6G_Upper_Mid-Band_8__4_Device_MIMO_With_Enhanced_Spectral_Efficiency.pdf) · [DOI](https://doi.org/10.1109/ACCESS.2024.3419549)
+
+- **引用原因／建議用途：** 直接比較低姿態四埠貼片模組的尺寸、阻抗頻寬與隔離度；可引用短路金屬壁雙模共振及低介電常數空氣層的展頻機制。
+- **建議引用位置：** 文獻回顧、設計原理、性能比較（1.2.2、1.2.3、2.2、2.5）
+- **原文依據與研究成果：** 4PP 模組面積 27.5 × 27.5 mm²、厚 1 mm（0.4 mm FR4＋0.6 mm 空氣層）；約 6.4–8.6 GHz（29.3%），涵蓋 6.425–8.4 GHz，埠間隔離大於 10 dB。短路金屬壁激發半波及四分之一波共振；兩模組形成 8 埠，8 × 4 系統實測最高 37.3 bps/Hz。
+- **原文位置（PDF 頁碼）：** 1–4；第二節、圖 1–4
+- 引用注意：37.3 bps/Hz 為八埠系統場域測試，不能視為單一四埠模組結果；比較頻寬時應核對反射係數門檻。
+
+### Upper Mid-Band Low-Profile Linear Four-Antenna Module and Its MIMO Performance for 6G Mobile Device Applications
+
+2025 · Wong et al. · 6G／線型四埠 · P40
+
+[原文 PDF](01_Research%20Papers/Upper_Mid-Band_Low-Profile_Linear_Four-Antenna_Module_and_Its_MIMO_Performance_for_6G_Mobile_Device_Applications.pdf) · [DOI](https://doi.org/10.1109/ACCESS.2025.3640691)
+
+- **引用原因／建議用途：** 比較 1 × 4 線型與 2 × 2 四天線配置、180° 與 90° 旋轉排列的差異，可支持背蓋空間配置及降低輻射相關性之討論。
+- **建議引用位置：** 文獻回顧、設計原理、性能比較（1.2.2、1.2.3、2.5）
+- **原文依據與研究成果：** 1 × 4 輻射天線區 14.1 × 63.9 mm²，地板 30 × 70 mm²；厚 1 mm（0.4 mm FR4＋0.6 mm 空氣層），−6 dB 涵蓋 7.125–8.4 GHz（目標頻帶相對頻寬約 16.4%）；相鄰元件採 180° 旋轉。兩模組 8 × 4 系統實測約 31.7 bps/Hz，支援 1024 QAM。
+- **原文位置（PDF 頁碼）：** 1–3；表 1、圖 1、第二節
+- 引用注意：14.1 × 63.9 mm² 是四天線區而非完整地板；31.7 bps/Hz 屬雙模組系統，7.125–8.4 GHz 為文獻研究的候選頻帶。
+
+### Low-Profile Compact 8-Port MIMO Antenna Module and Its 1 × 2 Array for 6G 16 × 8 Device MIMO Application
+
+2023 · Wong et al. · 6G／背蓋八埠雙極化 · P41
+
+[原文 PDF](01_Research%20Papers/Low-Profile_Compact_8-Port_MIMO_Antenna_Module_and_Its_1__2_Array_for_6G_16__8_Device_MIMO_Application.pdf) · [DOI](https://doi.org/10.1109/ACCESS.2023.3338731)
+
+- **引用原因／建議用途：** 支持手機背蓋高密度多埠整合與極多接收天線輔助 MIMO（ERA-aided MIMO）的研究背景；可比較四埠與八埠模組的空間利用及極化多樣性。
+- **建議引用位置：** 文獻回顧、設計原理、性能比較（1.2.1、1.2.2、1.2.3、2.5）
+- **原文依據與研究成果：** 四個改良雙極化貼片構成 8 埠模組，36 × 36 mm²、厚 1 mm，涵蓋 6.425–7.125 GHz；每埠等效占用面積 0.074λ²。1 × 2 模組陣列提供 16 個接收天線，16 × 8 系統測試支援 1024 QAM、頻譜效率大於 56 bps/Hz；200 MHz 頻寬對應超過 10 Gbps 的資料速率。
+- **原文位置（PDF 頁碼）：** 1–2；摘要、圖 1
+- 引用注意：八埠模組與四埠模組的埠數、極化及頻帶不同；系統頻譜效率與資料速率不可直接當作單模組的天線性能。
 
 ### Low-Profile Four-Port MIMO Antenna Module Based 16-Port Closely-Spaced 2 × 2 Module Array for 6G Upper Mid-Band Mobile Devices
 
