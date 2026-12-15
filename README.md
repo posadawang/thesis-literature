@@ -110,25 +110,60 @@ A：核心推薦（15 篇）｜B：輔助引用（16 篇）｜C：備用（8 篇
 
 單一貼片展頻理論僅作 1.2.2 輔助依據，不視作 MIMO 性能比較；其他／備用含效率理論、可重構、定位等延伸文獻。
 
+## 2.5 天線性能比較候選（更新）
+
+主要比較 7 篇（Wong 3 篇、Cheng、Qian、Tian、Hu 各一篇），補充比較 5 篇；其餘 27 篇不列入。分類與 A/B/C 引用價值獨立。候選不是最終引用名單。
+
+### 主要比較
+
+| ID | 文獻 | 比較理由與限制 |
+|---|---|---|
+| P25 | [Low-Profile Four-Port MIMO Antenna Module Based 16-Port Closely-Spaced 2 × 2 Module Array for 6G Upper Mid-Band Mobile Devices](https://github.com/posadawang/thesis-literature/blob/main/01_Research%20Papers/Low-Profile%20Four-Port%20MIMO%20Antenna%20Module%20Based%2016-Port%20Closely-Spaced%202%20%C3%97%202%20Module%20Array%20for%206G%20Upper%20Mid-Band%20Mobile%20Devices.pdf) | 6G 四埠背蓋、0.9 mm、40 × 40 mm 接地層；最接近的結構基準。 |
+| P39 | [Wideband 4-Port Patch Antenna Module Based Compact 8-Port Two-Module Antenna for 6G Upper Mid-Band 8 × 4 Device MIMO With Enhanced Spectral Efficiency](https://github.com/posadawang/thesis-literature/blob/main/01_Research%20Papers/Wideband_4-Port_Patch_Antenna_Module_Based_Compact_8-Port_Two-Module_Antenna_for_6G_Upper_Mid-Band_8__4_Device_MIMO_With_Enhanced_Spectral_Efficiency.pdf) | 6G 上中頻四埠寬頻貼片；與 P25 形成相同應用下的寬頻比較。 |
+| P22 | [Hybrid MIMO Antennas Comprising Ultra-Wideband Frame Conjoined Two-Antenna Elements in 3.3-8.4 GHz and Low-Profile Backcover Four-Antenna Module in 6.425-8.4 GHz for 5G/6G Smartphones](https://github.com/posadawang/thesis-literature/blob/main/01_Research%20Papers/Hybrid%20MIMO%20Antennas%20Comprising%20Ultra-Wideband%20Frame%20Conjoined%20Two-Antenna%20Elements%20in%203.3-8.4%20GHz%20and%20Low-Profile%20Backcover%20Four-Antenna%20Module%20in%206.425-8.4%20GHz%20for%205G%EF%BC%8F6G%20Smartphones.pdf) | 5G/6G 混合天線中僅比較背蓋 B4A 四埠模組（Ports 5–8），不使用邊框頻寬。 |
+| P26 | [Low-Profile MIMO Trapezoidal Patch Antenna for 5G Wideband Mobile Antenna Application](https://github.com/posadawang/thesis-literature/blob/main/01_Research%20Papers/Low-Profile%20MIMO%20Trapezoidal%20Patch%20Antenna%20for%205G%20Wideband%20Mobile%20Antenna%20Application.pdf) | Cheng 等人：獨立研究團隊的 5G 四埠低姿態梯形貼片，42 × 42 mm 接地層、2 mm 高；原文為可置於金屬面的行動裝置模組，不強稱已在實機背蓋驗證。 |
+| P28 | [Low-Profile Wideband Patch Antenna Using Even and Odd Modes for 5G Terminal Applications](https://github.com/posadawang/thesis-literature/blob/main/01_Research%20Papers/Low-Profile%20Wideband%20Patch%20Antenna%20Using%20Even%20and%20Odd%20Modes%20for%205G%20Terminal%20Applications.pdf) | Qian 等人：明確為手機背蓋四單元，厚 1 mm、奇偶模展頻及中和線解耦；比較四單元實測而非單元頻寬。 |
+| P38 | [Wideband Shared-Radiator Four-Element MIMO Antenna Module for 5G Mobile Terminals](https://github.com/posadawang/thesis-literature/blob/main/01_Research%20Papers/Wideband%20Shared-Radiator%20Four-Element%20MIMO%20Antenna%20Module%20for%205G%20Mobile%20Terminals.pdf) | Tian 與 Du：四單元共享輻射體、直接整合手機接地層；單模組模擬與雙模組八埠實測分列。 |
+| P35 | [Wideband Back Cover Microstrip Antenna With Multiple Shorting Vias for Mobile 5G MIMO Applications](https://github.com/posadawang/thesis-literature/blob/main/01_Research%20Papers/Wideband%20Back%20Cover%20Microstrip%20Antenna%20With%20Multiple%20Shorting%20Vias%20for%20Mobile%205G%20MIMO%20Applications.pdf) | Hu 與 Li：明確為手機背蓋四單元，三模展頻與短路孔；實測 3.3–5.0 GHz，作不同頻帶與厚度的技術對照。 |
+
+### 補充比較
+
+| ID | 文獻 | 比較理由與限制 |
+|---|---|---|
+| P40 | [Upper Mid-Band Low-Profile Linear Four-Antenna Module and Its MIMO Performance for 6G Mobile Device Applications](https://github.com/posadawang/thesis-literature/blob/main/01_Research%20Papers/Upper_Mid-Band_Low-Profile_Linear_Four-Antenna_Module_and_Its_MIMO_Performance_for_6G_Mobile_Device_Applications.pdf) | 同為四埠背蓋，但 1 × 4 線型配置與方形四象限結構差異較大；必要時補充。 |
+| P41 | [Low-Profile Compact 8-Port MIMO Antenna Module and Its 1 × 2 Array for 6G 16 × 8 Device MIMO Application](https://github.com/posadawang/thesis-literature/blob/main/01_Research%20Papers/Low-Profile_Compact_8-Port_MIMO_Antenna_Module_and_Its_1__2_Array_for_6G_16__8_Device_MIMO_Application.pdf) | 八埠雙極化背蓋模組，埠數不同；不直接比較單埠平均面積與四埠模組。 |
+| P07 | [A Wideband Low-Profile Microstrip MIMO Antenna for 5G Mobile Phones](https://github.com/posadawang/thesis-literature/blob/main/01_Research%20Papers/A%20Wideband%20Low-Profile%20Microstrip%20MIMO%20Antenna%20for%205G%20Mobile%20Phones.pdf) | 八單元背蓋微帶，0.787 mm，適合薄型化與效率背景對照，但非四埠模組。 |
+| P36 | [Wideband Back-Cover Antenna Design Using Dual Characteristic Modes With High Isolation for 5G MIMO Smartphone](https://github.com/posadawang/thesis-literature/blob/main/01_Research%20Papers/Wideband%20Back-Cover%20Antenna%20Design%20Using%20Dual%20Characteristic%20Modes%20With%20High%20Isolation%20for%205G%20MIMO%20Smartphone.pdf) | 背蓋雙天線對與八埠整機，模組埠數不同；補充高隔離設計。 |
+| P27 | [Low-Profile Wideband Four-Corner-Fed Square Patch Antenna for 5G MIMO Mobile Antenna Application](https://github.com/posadawang/thesis-literature/blob/main/01_Research%20Papers/Low-Profile%20Wideband%20Four-Corner-Fed%20Square%20Patch%20Antenna%20for%205G%20MIMO%20Mobile%20Antenna%20Application.pdf) | 四埠共用方形貼片，較早期 5G 與較厚設計；補充演進，避免主要表過度集中單一團隊。 |
+
+### 不列入性能比較的重點理論文獻
+
+- P24：[Investigation on the Radiation Efficiency Local Minimum in Open-Slot and T-Shaped Antennas](https://github.com/posadawang/thesis-literature/blob/main/01_Research%20Papers/Investigation%20on%20the%20Radiation%20Efficiency%20Local%20Minimum%20in%20Open-Slot%20and%20T-Shaped%20Antennas.pdf)。僅作輻射效率局部極小值的機制分析；不列入 2.5 性能比較。需有相應效率及電流結果才引用。
+- P17：[Efficiency Analysis of Parasitic Common and Differential Modes for Ultrathin Circularly Polarized Microstrip Antenna](https://github.com/posadawang/thesis-literature/blob/main/01_Research%20Papers/Efficiency%20Analysis%20of%20Parasitic%20Common%20and%20Differential%20Modes%20for%20Ultrathin%20Circularly%20Polarized%20Microstrip%20Antenna.pdf)。效率與寄生模態理論，僅供結果討論，不列入 2.5 性能比較。
+- P32：[Shared-Radiator Wideband Grounded Patch Antenna Pair With Bending Slot for Mobile Terminals](https://github.com/posadawang/thesis-literature/blob/main/01_Research%20Papers/Shared-Radiator%20Wideband%20Grounded%20Patch%20Antenna%20Pair%20With%20Bending%20Slot%20for%20Mobile%20Terminals.pdf)。彎折槽及電磁耦合抵消的主要設計參考；原文單模組為 5 GHz Wi-Fi 二埠天線對，不列入四埠背蓋主要性能表。
+- P01：[A 12-Port Circularly Polarized Dual-Band Back-Cover MIMO Antenna for 5G Smartphones](https://github.com/posadawang/thesis-literature/blob/main/01_Research%20Papers/A%2012-Port%20Circularly%20Polarized%20Dual-Band%20Back-Cover%20MIMO%20Antenna%20for%205G%20Smartphones.pdf)。12 埠圓極化雙頻背蓋天線，埠數、極化與目標頻段差異大；備用，不列入主要或補充性能比較。
+
+正式比較須統一反射門檻、模擬／實測、單模組／整機、地板／輻射區與效率定義，並標示頻帶及電氣尺寸差異；不將系統頻譜效率當作單模組性能。
+
 ## 文獻索引
 
 ### A 級 — 核心推薦
 
 | 文獻（作者／年份） | 引用原因 | 建議位置 | 原文 |
 |---|---|---|---|
-| **Wideband 4-Port Patch Antenna Module Based Compact 8-Port Two-Module Antenna for 6G Upper Mid-Band 8 × 4 Device MIMO With Enhanced Spectral Efficiency**<br>2024 · Wong et al. · 6G／背蓋四埠寬頻 · P39 | 直接比較低姿態四埠貼片模組的尺寸、阻抗頻寬與隔離度；可引用短路金屬壁雙模共振及低介電常數空氣層的展頻機制。 | 文獻回顧、設計原理、性能比較（1.2.2、1.2.3、2.2、2.5） | [原文 PDF](01_Research%20Papers/Wideband_4-Port_Patch_Antenna_Module_Based_Compact_8-Port_Two-Module_Antenna_for_6G_Upper_Mid-Band_8__4_Device_MIMO_With_Enhanced_Spectral_Efficiency.pdf) · [DOI](https://doi.org/10.1109/ACCESS.2024.3419549) |
-| **Upper Mid-Band Low-Profile Linear Four-Antenna Module and Its MIMO Performance for 6G Mobile Device Applications**<br>2025 · Wong et al. · 6G／線型四埠 · P40 | 比較 1 × 4 線型與 2 × 2 四天線配置、180° 與 90° 旋轉排列的差異，可支持背蓋空間配置及降低輻射相關性之討論。 | 文獻回顧、設計原理、性能比較（1.2.2、1.2.3、2.5） | [原文 PDF](01_Research%20Papers/Upper_Mid-Band_Low-Profile_Linear_Four-Antenna_Module_and_Its_MIMO_Performance_for_6G_Mobile_Device_Applications.pdf) · [DOI](https://doi.org/10.1109/ACCESS.2025.3640691) |
-| **Low-Profile Compact 8-Port MIMO Antenna Module and Its 1 × 2 Array for 6G 16 × 8 Device MIMO Application**<br>2023 · Wong et al. · 6G／背蓋八埠雙極化 · P41 | 支持手機背蓋高密度多埠整合與極多接收天線輔助 MIMO（ERA-aided MIMO）的研究背景；可比較四埠與八埠模組的空間利用及極化多樣性。 | 文獻回顧、設計原理、性能比較（1.2.1、1.2.2、1.2.3、2.5） | [原文 PDF](01_Research%20Papers/Low-Profile_Compact_8-Port_MIMO_Antenna_Module_and_Its_1__2_Array_for_6G_16__8_Device_MIMO_Application.pdf) · [DOI](https://doi.org/10.1109/ACCESS.2023.3338731) |
-| **Low-Profile Four-Port MIMO Antenna Module Based 16-Port Closely-Spaced 2 × 2 Module Array for 6G Upper Mid-Band Mobile Devices**<br>2023 · Wong et al. · 6G／背蓋四埠 · P25 | 與本研究 40 × 40 × 0.9 mm³ 的地板及高度最接近，可作主要結構基準；支持低姿態四埠模組及 6G 高階 MIMO 的研究動機。 | 緒論、設計原理、性能比較 | [原文 PDF](01_Research%20Papers/Low-Profile%20Four-Port%20MIMO%20Antenna%20Module%20Based%2016-Port%20Closely-Spaced%202%20%C3%97%202%20Module%20Array%20for%206G%20Upper%20Mid-Band%20Mobile%20Devices.pdf) · [DOI](https://doi.org/10.1109/ACCESS.2023.3322730) |
-| **Hybrid MIMO Antennas Comprising Ultra-Wideband Frame Conjoined Two-Antenna Elements in 3.3-8.4 GHz and Low-Profile Backcover Four-Antenna Module in 6.425-8.4 GHz for 5G/6G Smartphones**<br>2025 · Wong et al. · 6G／背蓋四埠 · P22 | 最直接支持 5G／6G 混合配置及上中頻寬頻需求；比較 B4A 的頻寬、尺寸與雙共振結構。 | 緒論、設計原理、性能比較 | [原文 PDF](01_Research%20Papers/Hybrid%20MIMO%20Antennas%20Comprising%20Ultra-Wideband%20Frame%20Conjoined%20Two-Antenna%20Elements%20in%203.3-8.4%20GHz%20and%20Low-Profile%20Backcover%20Four-Antenna%20Module%20in%206.425-8.4%20GHz%20for%205G%EF%BC%8F6G%20Smartphones.pdf) · [DOI](https://doi.org/10.1109/ACCESS.2025.3573721) |
+| **Wideband 4-Port Patch Antenna Module Based Compact 8-Port Two-Module Antenna for 6G Upper Mid-Band 8 × 4 Device MIMO With Enhanced Spectral Efficiency**<br>2024 · Wong et al. · 6G／背蓋四埠寬頻 · P39 | 直接比較低姿態四埠貼片模組的尺寸、阻抗頻寬與隔離度；可引用短路金屬壁雙模共振及低介電常數空氣層的展頻機制。 | 文獻回顧、設計原理、2.5 性能比較－主要（1.2.2、1.2.3、2.2） | [原文 PDF](01_Research%20Papers/Wideband_4-Port_Patch_Antenna_Module_Based_Compact_8-Port_Two-Module_Antenna_for_6G_Upper_Mid-Band_8__4_Device_MIMO_With_Enhanced_Spectral_Efficiency.pdf) · [DOI](https://doi.org/10.1109/ACCESS.2024.3419549) |
+| **Upper Mid-Band Low-Profile Linear Four-Antenna Module and Its MIMO Performance for 6G Mobile Device Applications**<br>2025 · Wong et al. · 6G／線型四埠 · P40 | 比較 1 × 4 線型與 2 × 2 四天線配置、180° 與 90° 旋轉排列的差異，可支持背蓋空間配置及降低輻射相關性之討論。 | 文獻回顧、設計原理、2.5 性能比較－補充（1.2.2、1.2.3） | [原文 PDF](01_Research%20Papers/Upper_Mid-Band_Low-Profile_Linear_Four-Antenna_Module_and_Its_MIMO_Performance_for_6G_Mobile_Device_Applications.pdf) · [DOI](https://doi.org/10.1109/ACCESS.2025.3640691) |
+| **Low-Profile Compact 8-Port MIMO Antenna Module and Its 1 × 2 Array for 6G 16 × 8 Device MIMO Application**<br>2023 · Wong et al. · 6G／背蓋八埠雙極化 · P41 | 支持手機背蓋高密度多埠整合與極多接收天線輔助 MIMO（ERA-aided MIMO）的研究背景；可比較四埠與八埠模組的空間利用及極化多樣性。 | 文獻回顧、設計原理、2.5 性能比較－補充（1.2.1、1.2.2、1.2.3） | [原文 PDF](01_Research%20Papers/Low-Profile_Compact_8-Port_MIMO_Antenna_Module_and_Its_1__2_Array_for_6G_16__8_Device_MIMO_Application.pdf) · [DOI](https://doi.org/10.1109/ACCESS.2023.3338731) |
+| **Low-Profile Four-Port MIMO Antenna Module Based 16-Port Closely-Spaced 2 × 2 Module Array for 6G Upper Mid-Band Mobile Devices**<br>2023 · Wong et al. · 6G／背蓋四埠 · P25 | 與本研究 40 × 40 × 0.9 mm³ 的地板及高度最接近，可作主要結構基準；支持低姿態四埠模組及 6G 高階 MIMO 的研究動機。 | 緒論、設計原理、2.5 性能比較－主要 | [原文 PDF](01_Research%20Papers/Low-Profile%20Four-Port%20MIMO%20Antenna%20Module%20Based%2016-Port%20Closely-Spaced%202%20%C3%97%202%20Module%20Array%20for%206G%20Upper%20Mid-Band%20Mobile%20Devices.pdf) · [DOI](https://doi.org/10.1109/ACCESS.2023.3322730) |
+| **Hybrid MIMO Antennas Comprising Ultra-Wideband Frame Conjoined Two-Antenna Elements in 3.3-8.4 GHz and Low-Profile Backcover Four-Antenna Module in 6.425-8.4 GHz for 5G/6G Smartphones**<br>2025 · Wong et al. · 6G／背蓋四埠 · P22 | 最直接支持 5G／6G 混合配置及上中頻寬頻需求；比較 B4A 的頻寬、尺寸與雙共振結構。 | 緒論、設計原理、2.5 性能比較－主要 | [原文 PDF](01_Research%20Papers/Hybrid%20MIMO%20Antennas%20Comprising%20Ultra-Wideband%20Frame%20Conjoined%20Two-Antenna%20Elements%20in%203.3-8.4%20GHz%20and%20Low-Profile%20Backcover%20Four-Antenna%20Module%20in%206.425-8.4%20GHz%20for%205G%EF%BC%8F6G%20Smartphones.pdf) · [DOI](https://doi.org/10.1109/ACCESS.2025.3573721) |
 | **Shared-Radiator Wideband Grounded Patch Antenna Pair With Bending Slot for Mobile Terminals**<br>2024 · Tian et al. · 地層／隔離／匹配 · P32 | 你的地層參數 Rp=0.6、Np=12、Ws=0.4、Ls=1.6 與該圖相同，應核對並交代借鑑來源；亦可說明電磁耦合抵消、匹配電路及 SMA 焊盤安排。 | 設計原理、結構演進 | [原文 PDF](01_Research%20Papers/Shared-Radiator%20Wideband%20Grounded%20Patch%20Antenna%20Pair%20With%20Bending%20Slot%20for%20Mobile%20Terminals.pdf) · [DOI](https://doi.org/10.1109/TAP.2023.3338780) |
-| **Wideband Back Cover Microstrip Antenna With Multiple Shorting Vias for Mobile 5G MIMO Applications**<br>2023 · Hu and Li · 背蓋／多模寬頻 · P35 | 支持四單元旋轉配置、低姿態貼片的多共振展頻，以及槽與 via 的設計思路。 | 文獻回顧、設計原理、性能比較 | [原文 PDF](01_Research%20Papers/Wideband%20Back%20Cover%20Microstrip%20Antenna%20With%20Multiple%20Shorting%20Vias%20for%20Mobile%205G%20MIMO%20Applications.pdf) · [DOI](https://doi.org/10.1109/TAP.2023.3291802) |
-| **A Wideband Low-Profile Microstrip MIMO Antenna for 5G Mobile Phones**<br>2022 · Cheng and Du · 背蓋／多模寬頻 · P07 | 提供低於 1 mm 的背蓋天線實例，說明多模展頻與低姿態下的性能限制。 | 文獻回顧、性能比較 | [原文 PDF](01_Research%20Papers/A%20Wideband%20Low-Profile%20Microstrip%20MIMO%20Antenna%20for%205G%20Mobile%20Phones.pdf) · [DOI](https://doi.org/10.1109/TAP.2021.3111330) |
-| **Low-Profile MIMO Trapezoidal Patch Antenna for 5G Wideband Mobile Antenna Application**<br>2025 · Cheng et al. · 背蓋／四埠寬頻 · P26 | 與本研究四埠、接近方形占用面積的設計可直接作比較；分支、短路針與耦合饋入可作展頻背景。 | 文獻回顧、性能比較 | [原文 PDF](01_Research%20Papers/Low-Profile%20MIMO%20Trapezoidal%20Patch%20Antenna%20for%205G%20Wideband%20Mobile%20Antenna%20Application.pdf) · [DOI](https://doi.org/10.1109/LAWP.2024.3512854) |
-| **Low-Profile Wideband Four-Corner-Fed Square Patch Antenna for 5G MIMO Mobile Antenna Application**<br>2021 · Wong et al. · 背蓋／四埠寬頻 · P27 | 支持四角饋入、槽與多模結合，以及四埠低相關輻射設計。 | 文獻回顧、設計原理、性能比較 | [原文 PDF](01_Research%20Papers/Low-Profile%20Wideband%20Four-Corner-Fed%20Square%20Patch%20Antenna%20for%205G%20MIMO%20Mobile%20Antenna%20Application.pdf) · [DOI](https://doi.org/10.1109/LAWP.2021.3119753) |
-| **Low-Profile Wideband Patch Antenna Using Even and Odd Modes for 5G Terminal Applications**<br>2024 · Qian et al. · 背蓋／多模寬頻 · P28 | 支持極薄結構以多模展頻，並說明中和線抑制相鄰耦合的替代方法。 | 文獻回顧、設計原理、性能比較 | [原文 PDF](01_Research%20Papers/Low-Profile%20Wideband%20Patch%20Antenna%20Using%20Even%20and%20Odd%20Modes%20for%205G%20Terminal%20Applications.pdf) · [DOI](https://doi.org/10.1109/LAWP.2024.3397614) |
-| **Wideband Shared-Radiator Four-Element MIMO Antenna Module for 5G Mobile Terminals**<br>2023 · Tian and Du · 背蓋／共享輻射體 · P38 | 四單元模組小型化與共享輻射體設計的重要比較對象；說明反向電流與饋入位置影響效率。 | 文獻回顧、性能比較 | [原文 PDF](01_Research%20Papers/Wideband%20Shared-Radiator%20Four-Element%20MIMO%20Antenna%20Module%20for%205G%20Mobile%20Terminals.pdf) · [DOI](https://doi.org/10.1109/TAP.2023.3264630) |
-| **Wideband Back-Cover Antenna Design Using Dual Characteristic Modes With High Isolation for 5G MIMO Smartphone**<br>2022 · Hu et al. · 背蓋／正交模態 · P36 | 說明背蓋配置可不占主板淨空、正交模態能抑制耦合，以及槽與分支可產生不同頻率共振。 | 文獻回顧、設計原理 | [原文 PDF](01_Research%20Papers/Wideband%20Back-Cover%20Antenna%20Design%20Using%20Dual%20Characteristic%20Modes%20With%20High%20Isolation%20for%205G%20MIMO%20Smartphone.pdf) · [DOI](https://doi.org/10.1109/TAP.2022.3145456) |
+| **Wideband Back Cover Microstrip Antenna With Multiple Shorting Vias for Mobile 5G MIMO Applications**<br>2023 · Hu and Li · 背蓋／多模寬頻 · P35 | 支持四單元旋轉配置、低姿態貼片的多共振展頻，以及槽與 via 的設計思路。 | 文獻回顧、設計原理、2.5 性能比較－主要 | [原文 PDF](01_Research%20Papers/Wideband%20Back%20Cover%20Microstrip%20Antenna%20With%20Multiple%20Shorting%20Vias%20for%20Mobile%205G%20MIMO%20Applications.pdf) · [DOI](https://doi.org/10.1109/TAP.2023.3291802) |
+| **A Wideband Low-Profile Microstrip MIMO Antenna for 5G Mobile Phones**<br>2022 · Cheng and Du · 背蓋／多模寬頻 · P07 | 提供低於 1 mm 的背蓋天線實例，說明多模展頻與低姿態下的性能限制。 | 文獻回顧、2.5 性能比較－補充 | [原文 PDF](01_Research%20Papers/A%20Wideband%20Low-Profile%20Microstrip%20MIMO%20Antenna%20for%205G%20Mobile%20Phones.pdf) · [DOI](https://doi.org/10.1109/TAP.2021.3111330) |
+| **Low-Profile MIMO Trapezoidal Patch Antenna for 5G Wideband Mobile Antenna Application**<br>2025 · Cheng et al. · 背蓋／四埠寬頻 · P26 | 與本研究四埠、接近方形占用面積的設計可直接作比較；分支、短路針與耦合饋入可作展頻背景。 | 文獻回顧、2.5 性能比較－主要 | [原文 PDF](01_Research%20Papers/Low-Profile%20MIMO%20Trapezoidal%20Patch%20Antenna%20for%205G%20Wideband%20Mobile%20Antenna%20Application.pdf) · [DOI](https://doi.org/10.1109/LAWP.2024.3512854) |
+| **Low-Profile Wideband Four-Corner-Fed Square Patch Antenna for 5G MIMO Mobile Antenna Application**<br>2021 · Wong et al. · 背蓋／四埠寬頻 · P27 | 支持四角饋入、槽與多模結合，以及四埠低相關輻射設計。 | 文獻回顧、設計原理、2.5 性能比較－補充 | [原文 PDF](01_Research%20Papers/Low-Profile%20Wideband%20Four-Corner-Fed%20Square%20Patch%20Antenna%20for%205G%20MIMO%20Mobile%20Antenna%20Application.pdf) · [DOI](https://doi.org/10.1109/LAWP.2021.3119753) |
+| **Low-Profile Wideband Patch Antenna Using Even and Odd Modes for 5G Terminal Applications**<br>2024 · Qian et al. · 背蓋／多模寬頻 · P28 | 支持極薄結構以多模展頻，並說明中和線抑制相鄰耦合的替代方法。 | 文獻回顧、設計原理、2.5 性能比較－主要 | [原文 PDF](01_Research%20Papers/Low-Profile%20Wideband%20Patch%20Antenna%20Using%20Even%20and%20Odd%20Modes%20for%205G%20Terminal%20Applications.pdf) · [DOI](https://doi.org/10.1109/LAWP.2024.3397614) |
+| **Wideband Shared-Radiator Four-Element MIMO Antenna Module for 5G Mobile Terminals**<br>2023 · Tian and Du · 背蓋／共享輻射體 · P38 | 四單元模組小型化與共享輻射體設計的重要比較對象；說明反向電流與饋入位置影響效率。 | 文獻回顧、2.5 性能比較－主要 | [原文 PDF](01_Research%20Papers/Wideband%20Shared-Radiator%20Four-Element%20MIMO%20Antenna%20Module%20for%205G%20Mobile%20Terminals.pdf) · [DOI](https://doi.org/10.1109/TAP.2023.3264630) |
+| **Wideband Back-Cover Antenna Design Using Dual Characteristic Modes With High Isolation for 5G MIMO Smartphone**<br>2022 · Hu et al. · 背蓋／正交模態 · P36 | 說明背蓋配置可不占主板淨空、正交模態能抑制耦合，以及槽與分支可產生不同頻率共振。 | 文獻回顧、設計原理、2.5 性能比較－補充 | [原文 PDF](01_Research%20Papers/Wideband%20Back-Cover%20Antenna%20Design%20Using%20Dual%20Characteristic%20Modes%20With%20High%20Isolation%20for%205G%20MIMO%20Smartphone.pdf) · [DOI](https://doi.org/10.1109/TAP.2022.3145456) |
 | **Antenna Decoupling by Common and Differential Modes Cancellation**<br>2021 · Sun et al. · 隔離理論 · P09 | 可作共模／差模抵消的理論引用，解釋為何改變電流路徑或耦合阻抗能改善隔離。 | 設計原理 | [原文 PDF](01_Research%20Papers/Antenna%20Decoupling%20by%20Common%20and%20Differential%20Modes%20Cancellation.pdf) · [DOI](https://doi.org/10.1109/TAP.2020.3009427) |
 | **MIMO Antenna Using Hybrid Electric and Magnetic Coupling for Isolation Enhancement**<br>2017 · Xue et al. · 隔離理論 · P29 | 提供電耦合與磁耦合抵消的原理依據，與 Tian 彎折槽文獻配合引用。 | 設計原理 | [原文 PDF](01_Research%20Papers/MIMO%20Antenna%20Using%20Hybrid%20Electric%20and%20Magnetic%20Coupling%20for%20Isolation%20Enhancement.pdf) · [DOI](https://doi.org/10.1109/TAP.2017.2738033) |
 
@@ -137,14 +172,14 @@ A：核心推薦（15 篇）｜B：輔助引用（16 篇）｜C：備用（8 篇
 | 文獻（作者／年份） | 引用原因 | 建議位置 | 原文 |
 |---|---|---|---|
 | **A Patch MIMO Antenna With High Isolation Using Extended Fence Strip**<br>2025 · Li et al. · 隔離／金屬柵欄 · P04 | 比較金屬柵欄抑制近場及表面波耦合的替代技術。 | 設計原理、文獻回顧 | [原文 PDF](01_Research%20Papers/A%20Patch%20MIMO%20Antenna%20With%20High%20Isolation%20Using%20Extended%20Fence%20Strip.pdf) · [DOI](https://doi.org/10.1109/LAWP.2025.3574562) |
-| **Efficiency Analysis of Parasitic Common and Differential Modes for Ultrathin Circularly Polarized Microstrip Antenna**<br>2025 · Hu et al. · 效率理論 · P17 | 低姿態展頻時應同時觀察效率，不可只看反射係數；適合結果討論中的限制。 | 結果討論 | [原文 PDF](01_Research%20Papers/Efficiency%20Analysis%20of%20Parasitic%20Common%20and%20Differential%20Modes%20for%20Ultrathin%20Circularly%20Polarized%20Microstrip%20Antenna.pdf) · [DOI](https://doi.org/10.1109/TAP.2025.3526902) |
+| **Efficiency Analysis of Parasitic Common and Differential Modes for Ultrathin Circularly Polarized Microstrip Antenna**<br>2025 · Hu et al. · 效率理論 · P17 | 低姿態展頻時應同時觀察效率，不可只看反射係數；適合結果討論中的限制。 | 效率理論、結果討論 | [原文 PDF](01_Research%20Papers/Efficiency%20Analysis%20of%20Parasitic%20Common%20and%20Differential%20Modes%20for%20Ultrathin%20Circularly%20Polarized%20Microstrip%20Antenna.pdf) · [DOI](https://doi.org/10.1109/TAP.2025.3526902) |
 | **An Eight Element Wideband DGS MIMO Antenna System for 5G Handheld Devices**<br>2024 · Abdullah et al. · DGS／邊框 · P08 | 說明缺陷地結構與多槽能調整共振及抑制耦合，適合地層設計相關回顧。 | 文獻回顧、設計原理 | [原文 PDF](01_Research%20Papers/An%20Eight%20Element%20Wideband%20DGS%20MIMO%20Antenna%20System%20for%205G%20Handheld%20Devices.pdf) · [DOI](https://doi.org/10.1109/ACCESS.2024.3467060) |
 | **Dual-Polarized Wideband 5G N77 Band Slotted MIMO Antenna System for Next-Generation Smartphones**<br>2024 · Kiani et al. · DGS／邊框 · P16 | 支持地層開槽及不同電流路徑形成多共振，補充手機 DGS 方法。 | 文獻回顧、設計原理 | [原文 PDF](01_Research%20Papers/Dual-Polarized%20Wideband%205G%20N77%20Band%20Slotted%20MIMO%20Antenna%20System%20for%20Next-Generation%20Smartphones.pdf) · [DOI](https://doi.org/10.1109/ACCESS.2024.3370860) |
 | **Tri-Mode Dual-Patch MIMO Antenna With High Isolation for 5G Terminal Applications**<br>2024 · Qian et al. · 隔離／正交模態 · P33 | 提供多埠共享輻射體、正交模態解耦的例子。 | 文獻回顧、設計原理 | [原文 PDF](01_Research%20Papers/Tri-Mode%20Dual-Patch%20MIMO%20Antenna%20With%20High%20Isolation%20for%205G%20Terminal%20Applications.pdf) · [DOI](https://doi.org/10.1109/TAP.2023.3340024) |
 | **Dual-Band Antenna Pair With High Isolation Using Multiple Orthogonal Modes for 5G Smartphones**<br>2023 · Hu et al. · 正交模態／邊框 · P14 | 補充多模態與雙頻隔離的解法，與寬頻連續涵蓋設計形成對照。 | 文獻回顧、設計原理 | [原文 PDF](01_Research%20Papers/Dual-Band%20Antenna%20Pair%20With%20High%20Isolation%20Using%20Multiple%20Orthogonal%20Modes%20for%205G%20Smartphones.pdf) · [DOI](https://doi.org/10.1109/TAP.2022.3233458) |
 | **High-Isolated Coupling-Grounded Patch Antenna Pair With Shared Radiator for the Application of 5G Mobile Terminals**<br>2022 · Zhang et al. · 隔離理論 · P21 | 支持接地金屬針與對稱面耦合控制，可作解耦技術綜述。 | 設計原理、文獻回顧 | [原文 PDF](01_Research%20Papers/High-Isolated%20Coupling-Grounded%20Patch%20Antenna%20Pair%20With%20Shared%20Radiator%20for%20the%20Application%20of%205G%20Mobile%20Terminals.pdf) · [DOI](https://doi.org/10.1109/TAP.2022.3168276) |
 | **Four-Port Wideband Annular-Ring Patch Antenna Generating Four Decoupled Waves for 5G Multi-Input–Multi-Output Access Points**<br>2021 · Wong et al. · 四埠／寬頻 · P19 | 說明四埠共享貼片、間隙耦合短路條及低相關輻射概念，可作早期技術演進。 | 文獻回顧、設計原理 | [原文 PDF](01_Research%20Papers/Four-Port%20Wideband%20Annular-Ring%20Patch%20Antenna%20Generating%20Four%20Decoupled%20Waves%20for%205G%20Multi-Input%E2%80%93Multi-Output%20Access%20Points.pdf) · [DOI](https://doi.org/10.1109/TAP.2020.3025237) |
-| **Investigation on the Radiation Efficiency Local Minimum in Open-Slot and T-Shaped Antennas**<br>2021 · Liu et al. · 效率理論 · P24 | 若實際效率曲線出現凹陷，可用作分析效率與阻抗匹配不同步的理論背景。 | 結果討論 | [原文 PDF](01_Research%20Papers/Investigation%20on%20the%20Radiation%20Efficiency%20Local%20Minimum%20in%20Open-Slot%20and%20T-Shaped%20Antennas.pdf) · [DOI](https://doi.org/10.1109/TAP.2021.3060137) |
+| **Investigation on the Radiation Efficiency Local Minimum in Open-Slot and T-Shaped Antennas**<br>2021 · Liu et al. · 效率理論 · P24 | 若實際效率曲線出現凹陷，可用作分析效率與阻抗匹配不同步的理論背景。 | 效率理論、結果討論 | [原文 PDF](01_Research%20Papers/Investigation%20on%20the%20Radiation%20Efficiency%20Local%20Minimum%20in%20Open-Slot%20and%20T-Shaped%20Antennas.pdf) · [DOI](https://doi.org/10.1109/TAP.2021.3060137) |
 | **Wideband Decoupling of Integrated Slot Antenna Pairs for 5G Smartphones**<br>2021 · Sun et al. · 隔離／槽 · P37 | 證明槽與連接線可同時改善頻寬及隔離，適合討論寬頻解耦的替代方案。 | 文獻回顧、設計原理 | [原文 PDF](01_Research%20Papers/Wideband%20Decoupling%20of%20Integrated%20Slot%20Antenna%20Pairs%20for%205G%20Smartphones.pdf) · [DOI](https://doi.org/10.1109/TAP.2020.3021785) |
 | **A broadband multiple-input multiple-output loop antenna array for 5G cellular communications**<br>2020 · Parchin et al. · 邊框 MIMO · P02 | 提供傳統板緣 MIMO 的背景，對比背蓋天線利用不同空間。 | 緒論、文獻回顧 | [原文 PDF](01_Research%20Papers/A%20broadband%20multiple-input%20multiple-output%20loop%20antenna%20array%20for%205G%20cellular%20communications.pdf) · [DOI](https://doi.org/10.1016/j.aeue.2020.153476) |
 | **Wideband 5G MIMO Antenna With Integrated Orthogonal-Mode Dual-Antenna Pairs for Metal-Rimmed Smartphones**<br>2020 · Sun et al. · 正交模態／邊框 · P34 | 說明傳統手機邊框的寬頻 MIMO 與共用輻射體正交模解耦，作背蓋研究動機的對照。 | 緒論、文獻回顧 | [原文 PDF](01_Research%20Papers/Wideband%205G%20MIMO%20Antenna%20With%20Integrated%20Orthogonal-Mode%20Dual-Antenna%20Pairs%20for%20Metal-Rimmed%20Smartphones.pdf) · [DOI](https://doi.org/10.1109/TAP.2019.2948707) |
@@ -175,8 +210,9 @@ A：核心推薦（15 篇）｜B：輔助引用（16 篇）｜C：備用（8 篇
 [原文 PDF](01_Research%20Papers/Wideband_4-Port_Patch_Antenna_Module_Based_Compact_8-Port_Two-Module_Antenna_for_6G_Upper_Mid-Band_8__4_Device_MIMO_With_Enhanced_Spectral_Efficiency.pdf) · [DOI](https://doi.org/10.1109/ACCESS.2024.3419549)
 
 - **引用原因／建議用途：** 直接比較低姿態四埠貼片模組的尺寸、阻抗頻寬與隔離度；可引用短路金屬壁雙模共振及低介電常數空氣層的展頻機制。
-- **建議引用位置：** 文獻回顧、設計原理、性能比較（1.2.2、1.2.3、2.2、2.5）
-- **原文依據與研究成果：** 4PP 模組面積 27.5 × 27.5 mm²、厚 1 mm（0.4 mm FR4＋0.6 mm 空氣層）；約 6.4–8.6 GHz（29.3%），涵蓋 6.425–8.4 GHz，埠間隔離大於 10 dB。短路金屬壁激發半波及四分之一波共振；兩模組形成 8 埠，8 × 4 系統實測最高 37.3 bps/Hz。
+- **建議引用位置：** 文獻回顧、設計原理、2.5 性能比較－主要（1.2.2、1.2.3、2.2）
+- **性能比較分類：** 2.5 性能比較－主要。6G 上中頻四埠寬頻貼片；與 P25 形成相同應用下的寬頻比較。
+- **原文依據與研究成果：** 4PP 輻射區 27.5 × 27.5 mm²、單模組地板 40 × 40 mm²、厚 1 mm（0.4 mm FR4＋0.6 mm 空氣層）；模擬 −6 dB 約 6.4–8.6 GHz（29.3%），涵蓋 6.425–8.4 GHz，埠間隔離大於 10 dB。短路金屬壁激發半波及四分之一波共振；兩模組形成 8 埠，8 × 4 系統實測最高 37.3 bps/Hz。
 - **原文位置（PDF 頁碼）：** 1–4；第二節、圖 1–4
 - 引用注意：37.3 bps/Hz 為八埠系統場域測試，不能視為單一四埠模組結果；比較頻寬時應核對反射係數門檻。
 
@@ -187,7 +223,8 @@ A：核心推薦（15 篇）｜B：輔助引用（16 篇）｜C：備用（8 篇
 [原文 PDF](01_Research%20Papers/Upper_Mid-Band_Low-Profile_Linear_Four-Antenna_Module_and_Its_MIMO_Performance_for_6G_Mobile_Device_Applications.pdf) · [DOI](https://doi.org/10.1109/ACCESS.2025.3640691)
 
 - **引用原因／建議用途：** 比較 1 × 4 線型與 2 × 2 四天線配置、180° 與 90° 旋轉排列的差異，可支持背蓋空間配置及降低輻射相關性之討論。
-- **建議引用位置：** 文獻回顧、設計原理、性能比較（1.2.2、1.2.3、2.5）
+- **建議引用位置：** 文獻回顧、設計原理、2.5 性能比較－補充（1.2.2、1.2.3）
+- **性能比較分類：** 2.5 性能比較－補充。同為四埠背蓋，但 1 × 4 線型配置與方形四象限結構差異較大；必要時補充。
 - **原文依據與研究成果：** 1 × 4 輻射天線區 14.1 × 63.9 mm²，地板 30 × 70 mm²；厚 1 mm（0.4 mm FR4＋0.6 mm 空氣層），−6 dB 涵蓋 7.125–8.4 GHz（目標頻帶相對頻寬約 16.4%）；相鄰元件採 180° 旋轉。兩模組 8 × 4 系統實測約 31.7 bps/Hz，支援 1024 QAM。
 - **原文位置（PDF 頁碼）：** 1–3；表 1、圖 1、第二節
 - 引用注意：14.1 × 63.9 mm² 是四天線區而非完整地板；31.7 bps/Hz 屬雙模組系統，7.125–8.4 GHz 為文獻研究的候選頻帶。
@@ -199,7 +236,8 @@ A：核心推薦（15 篇）｜B：輔助引用（16 篇）｜C：備用（8 篇
 [原文 PDF](01_Research%20Papers/Low-Profile_Compact_8-Port_MIMO_Antenna_Module_and_Its_1__2_Array_for_6G_16__8_Device_MIMO_Application.pdf) · [DOI](https://doi.org/10.1109/ACCESS.2023.3338731)
 
 - **引用原因／建議用途：** 支持手機背蓋高密度多埠整合與極多接收天線輔助 MIMO（ERA-aided MIMO）的研究背景；可比較四埠與八埠模組的空間利用及極化多樣性。
-- **建議引用位置：** 文獻回顧、設計原理、性能比較（1.2.1、1.2.2、1.2.3、2.5）
+- **建議引用位置：** 文獻回顧、設計原理、2.5 性能比較－補充（1.2.1、1.2.2、1.2.3）
+- **性能比較分類：** 2.5 性能比較－補充。八埠雙極化背蓋模組，埠數不同；不直接比較單埠平均面積與四埠模組。
 - **原文依據與研究成果：** 四個改良雙極化貼片構成 8 埠模組，36 × 36 mm²、厚 1 mm，涵蓋 6.425–7.125 GHz；每埠等效占用面積 0.074λ²。1 × 2 模組陣列提供 16 個接收天線，16 × 8 系統測試支援 1024 QAM、頻譜效率大於 56 bps/Hz；200 MHz 頻寬對應超過 10 Gbps 的資料速率。
 - **原文位置（PDF 頁碼）：** 1–2；摘要、圖 1
 - 引用注意：八埠模組與四埠模組的埠數、極化及頻帶不同；系統頻譜效率與資料速率不可直接當作單模組的天線性能。
@@ -211,7 +249,8 @@ A：核心推薦（15 篇）｜B：輔助引用（16 篇）｜C：備用（8 篇
 [原文 PDF](01_Research%20Papers/Low-Profile%20Four-Port%20MIMO%20Antenna%20Module%20Based%2016-Port%20Closely-Spaced%202%20%C3%97%202%20Module%20Array%20for%206G%20Upper%20Mid-Band%20Mobile%20Devices.pdf) · [DOI](https://doi.org/10.1109/ACCESS.2023.3322730)
 
 - **引用原因／對本研究的用途：** 與本研究 40 × 40 × 0.9 mm³ 的地板及高度最接近，可作主要結構基準；支持低姿態四埠模組及 6G 高階 MIMO 的研究動機。
-- **建議引用位置：** 緒論、設計原理、性能比較
+- **建議引用位置：** 緒論、設計原理、2.5 性能比較－主要
+- **性能比較分類：** 2.5 性能比較－主要。6G 四埠背蓋、0.9 mm、40 × 40 mm 接地層；最接近的結構基準。
 - **原文依據與研究成果：** 單模組輻射貼片 31 × 31 mm，地板 40 × 40 mm；0.4 mm FR4 + 0.5 mm 空氣層；−6 dB 頻帶 7.025–8.4 GHz；16 埠陣列 65 × 65 mm，16 × 8 系統實測頻譜效率約 56 bps/Hz。
 - **原文位置（PDF 頁碼）：** 1–4；圖 1–3
 - 引用注意： 31 × 31 是單模組上方貼片尺寸，不是地板；56 bps/Hz 是整個 16 × 8 系統，不能當成本文四埠天線結果。
@@ -223,7 +262,8 @@ A：核心推薦（15 篇）｜B：輔助引用（16 篇）｜C：備用（8 篇
 [原文 PDF](01_Research%20Papers/Hybrid%20MIMO%20Antennas%20Comprising%20Ultra-Wideband%20Frame%20Conjoined%20Two-Antenna%20Elements%20in%203.3-8.4%20GHz%20and%20Low-Profile%20Backcover%20Four-Antenna%20Module%20in%206.425-8.4%20GHz%20for%205G%EF%BC%8F6G%20Smartphones.pdf) · [DOI](https://doi.org/10.1109/ACCESS.2025.3573721)
 
 - **引用原因／對本研究的用途：** 最直接支持 5G／6G 混合配置及上中頻寬頻需求；比較 B4A 的頻寬、尺寸與雙共振結構。
-- **建議引用位置：** 緒論、設計原理、性能比較
+- **建議引用位置：** 緒論、設計原理、2.5 性能比較－主要
+- **性能比較分類：** 2.5 性能比較－主要。5G/6G 混合天線中僅比較背蓋 B4A 四埠模組（Ports 5–8），不使用邊框頻寬。
 - **原文依據與研究成果：** 框架雙天線元件 3.3–8.4 GHz；背蓋四天線 B4A 模組 6.425–8.4 GHz，35 × 35 mm 地板、厚 1 mm（0.4 FR4 + 0.6 空氣層）；模擬效率約 60–80%。
 - **原文位置（PDF 頁碼）：** 1–4、6–8；圖 3、11–14
 - 引用注意： 框架天線 3.3–8.4 GHz 不是 B4A 的頻寬；6G 頻譜為該文提出的潛在範圍，不可寫成全部已正式定案。
@@ -236,6 +276,7 @@ A：核心推薦（15 篇）｜B：輔助引用（16 篇）｜C：備用（8 篇
 
 - **引用原因／對本研究的用途：** 你的地層參數 Rp=0.6、Np=12、Ws=0.4、Ls=1.6 與該圖相同，應核對並交代借鑑來源；亦可說明電磁耦合抵消、匹配電路及 SMA 焊盤安排。
 - **建議引用位置：** 設計原理、結構演進
+- **性能比較分類：** 不列入性能比較。彎折槽及電磁耦合抵消的主要設計參考；原文單模組為 5 GHz Wi-Fi 二埠天線對，不列入四埠背蓋主要性能表。
 - **原文依據與研究成果：** 14.5 × 14.5 × 2 mm³ 雙埠，5.15–5.85 GHz；彎折槽使模擬隔離由 >5.3 dB 至 >12 dB，實測 >14.3 dB；圖 1(d) 地層與匹配網路標示 Rp、Np、Ws、Ls。
 - **原文位置（PDF 頁碼）：** 1–3；圖 1(d)、2、4、5
 - 引用注意： 本文為雙埠 Wi-Fi，彎折槽位於其輻射貼片；不可把其隔離機制直接當成你的地層槽已驗證的機制。
@@ -247,7 +288,8 @@ A：核心推薦（15 篇）｜B：輔助引用（16 篇）｜C：備用（8 篇
 [原文 PDF](01_Research%20Papers/Wideband%20Back%20Cover%20Microstrip%20Antenna%20With%20Multiple%20Shorting%20Vias%20for%20Mobile%205G%20MIMO%20Applications.pdf) · [DOI](https://doi.org/10.1109/TAP.2023.3291802)
 
 - **引用原因／對本研究的用途：** 支持四單元旋轉配置、低姿態貼片的多共振展頻，以及槽與 via 的設計思路。
-- **建議引用位置：** 文獻回顧、設計原理、性能比較
+- **建議引用位置：** 文獻回顧、設計原理、2.5 性能比較－主要
+- **性能比較分類：** 2.5 性能比較－主要。Hu 與 Li：明確為手機背蓋四單元，三模展頻與短路孔；實測 3.3–5.0 GHz，作不同頻帶與厚度的技術對照。
 - **原文依據與研究成果：** 59.2 × 59.2 × 2.5 mm³ 四單元；對稱槽、兩組短路 vias 激發 monopole、TM10、TM01；實測 −6 dB 頻帶 3.3–5.0 GHz。
 - **原文位置（PDF 頁碼）：** 1–2；圖 1–2
 - 引用注意： 其頻帶較低、厚度不同；不能僅用絕對尺寸推論小型化優勢。
@@ -259,7 +301,8 @@ A：核心推薦（15 篇）｜B：輔助引用（16 篇）｜C：備用（8 篇
 [原文 PDF](01_Research%20Papers/A%20Wideband%20Low-Profile%20Microstrip%20MIMO%20Antenna%20for%205G%20Mobile%20Phones.pdf) · [DOI](https://doi.org/10.1109/TAP.2021.3111330)
 
 - **引用原因／對本研究的用途：** 提供低於 1 mm 的背蓋天線實例，說明多模展頻與低姿態下的性能限制。
-- **建議引用位置：** 文獻回顧、性能比較
+- **建議引用位置：** 文獻回顧、2.5 性能比較－補充
+- **性能比較分類：** 2.5 性能比較－補充。八單元背蓋微帶，0.787 mm，適合薄型化與效率背景對照，但非四埠模組。
 - **原文依據與研究成果：** 八單元背蓋微帶天線；厚 0.787 mm；−6 dB 4.4–5.04 GHz（13.6%），隔離 >18 dB，效率 >42%，ECC <0.24。
 - **原文位置（PDF 頁碼）：** 1；摘要
 - 引用注意： 八單元而非四埠；比較頻段及效率定義須一致。
@@ -271,7 +314,8 @@ A：核心推薦（15 篇）｜B：輔助引用（16 篇）｜C：備用（8 篇
 [原文 PDF](01_Research%20Papers/Low-Profile%20MIMO%20Trapezoidal%20Patch%20Antenna%20for%205G%20Wideband%20Mobile%20Antenna%20Application.pdf) · [DOI](https://doi.org/10.1109/LAWP.2024.3512854)
 
 - **引用原因／對本研究的用途：** 與本研究四埠、接近方形占用面積的設計可直接作比較；分支、短路針與耦合饋入可作展頻背景。
-- **建議引用位置：** 文獻回顧、性能比較
+- **建議引用位置：** 文獻回顧、2.5 性能比較－主要
+- **性能比較分類：** 2.5 性能比較－主要。Cheng 等人：獨立研究團隊的 5G 四埠低姿態梯形貼片，42 × 42 mm 接地層、2 mm 高；原文為可置於金屬面的行動裝置模組，不強稱已在實機背蓋驗證。
 - **原文依據與研究成果：** 42 × 42 × 2 mm³，四個旋轉梯形貼片；3.3–5.0 GHz（41%）；隔離 >10 dB，ECC <0.13，實測輻射效率 >40%。
 - **原文位置（PDF 頁碼）：** 1–2；圖 1–4
 - 引用注意： 使用 −6 dB 手機匹配準則；不要和 −10 dB 頻寬混列。
@@ -283,7 +327,8 @@ A：核心推薦（15 篇）｜B：輔助引用（16 篇）｜C：備用（8 篇
 [原文 PDF](01_Research%20Papers/Low-Profile%20Wideband%20Four-Corner-Fed%20Square%20Patch%20Antenna%20for%205G%20MIMO%20Mobile%20Antenna%20Application.pdf) · [DOI](https://doi.org/10.1109/LAWP.2021.3119753)
 
 - **引用原因／對本研究的用途：** 支持四角饋入、槽與多模結合，以及四埠低相關輻射設計。
-- **建議引用位置：** 文獻回顧、設計原理、性能比較
+- **建議引用位置：** 文獻回顧、設計原理、2.5 性能比較－補充
+- **性能比較分類：** 2.5 性能比較－補充。四埠共用方形貼片，較早期 5G 與較厚設計；補充演進，避免主要表過度集中單一團隊。
 - **原文依據與研究成果：** 40 × 40 mm 方形貼片，50 × 50 mm 地板，厚 2.4 mm；3.3–4.2 GHz；對角槽與中心線短路針形成半貼片 TM11 和四分之一貼片 TM1/2,1/2。
 - **原文位置（PDF 頁碼）：** 1–2；圖 1–3
 - 引用注意： 40 × 40 mm 是貼片，不是地板；−6 dB 標準。
@@ -295,10 +340,11 @@ A：核心推薦（15 篇）｜B：輔助引用（16 篇）｜C：備用（8 篇
 [原文 PDF](01_Research%20Papers/Low-Profile%20Wideband%20Patch%20Antenna%20Using%20Even%20and%20Odd%20Modes%20for%205G%20Terminal%20Applications.pdf) · [DOI](https://doi.org/10.1109/LAWP.2024.3397614)
 
 - **引用原因／對本研究的用途：** 支持極薄結構以多模展頻，並說明中和線抑制相鄰耦合的替代方法。
-- **建議引用位置：** 文獻回顧、設計原理、性能比較
-- **原文依據與研究成果：** 厚 1 mm，四個偶／奇共振模態；單元 −6 dB 3.4–4.2 GHz（21.1%）；四單元間距 3 mm，隔離 >21 dB（3.4–4.3 GHz）。
+- **建議引用位置：** 文獻回顧、設計原理、2.5 性能比較－主要
+- **性能比較分類：** 2.5 性能比較－主要。Qian 等人：明確為手機背蓋四單元，厚 1 mm、奇偶模展頻及中和線解耦；比較四單元實測而非單元頻寬。
+- **原文依據與研究成果：** 厚 1 mm，四個偶／奇共振模態；單元 −6 dB 3.4–4.2 GHz（21.1%）；四單元背蓋實測 −6 dB 涵蓋 3.4–4.3 GHz，隔離 >21 dB；間距 3 mm。
 - **原文位置（PDF 頁碼）：** 1–2；圖 1–4
-- 引用注意： 單元頻寬與整體隔離適用頻段不同；不應合併為同一性能數字。
+- 引用注意： 單元與四單元模組的頻寬不同；2.5 比較採四單元實測，勿混用單元數據。
 
 ### Wideband Shared-Radiator Four-Element MIMO Antenna Module for 5G Mobile Terminals
 
@@ -307,7 +353,8 @@ A：核心推薦（15 篇）｜B：輔助引用（16 篇）｜C：備用（8 篇
 [原文 PDF](01_Research%20Papers/Wideband%20Shared-Radiator%20Four-Element%20MIMO%20Antenna%20Module%20for%205G%20Mobile%20Terminals.pdf) · [DOI](https://doi.org/10.1109/TAP.2023.3264630)
 
 - **引用原因／對本研究的用途：** 四單元模組小型化與共享輻射體設計的重要比較對象；說明反向電流與饋入位置影響效率。
-- **建議引用位置：** 文獻回顧、性能比較
+- **建議引用位置：** 文獻回顧、2.5 性能比較－主要
+- **性能比較分類：** 2.5 性能比較－主要。Tian 與 Du：四單元共享輻射體、直接整合手機接地層；單模組模擬與雙模組八埠實測分列。
 - **原文依據與研究成果：** 30 × 30 × 2 mm³ 四單元共享貼片，模擬 −6 dB 4.25–5.13 GHz、隔離 >12.5 dB；兩模組八埠實測覆蓋 N79、隔離 >10 dB、效率 40.3–48.5%。
 - **原文位置（PDF 頁碼）：** 1–2；摘要、第二節
 - 引用注意： 單模組模擬與八埠實測要分開；本研究不一定採共享貼片。
@@ -319,7 +366,8 @@ A：核心推薦（15 篇）｜B：輔助引用（16 篇）｜C：備用（8 篇
 [原文 PDF](01_Research%20Papers/Wideband%20Back-Cover%20Antenna%20Design%20Using%20Dual%20Characteristic%20Modes%20With%20High%20Isolation%20for%205G%20MIMO%20Smartphone.pdf) · [DOI](https://doi.org/10.1109/TAP.2022.3145456)
 
 - **引用原因／對本研究的用途：** 說明背蓋配置可不占主板淨空、正交模態能抑制耦合，以及槽與分支可產生不同頻率共振。
-- **建議引用位置：** 文獻回顧、設計原理
+- **建議引用位置：** 文獻回顧、設計原理、2.5 性能比較－補充
+- **性能比較分類：** 2.5 性能比較－補充。背蓋雙天線對與八埠整機，模組埠數不同；補充高隔離設計。
 - **原文依據與研究成果：** 1.6 mm 背蓋雙天線對；兩組正交特徵模態（方環槽及邊緣分支）；八埠實測 3.3–3.8 GHz 隔離 >20 dB。
 - **原文位置（PDF 頁碼）：** 1–3；圖 1–4
 - 引用注意： 只有在自己完成 CMA 或電流驗證後才可宣稱相同模態。
@@ -332,6 +380,7 @@ A：核心推薦（15 篇）｜B：輔助引用（16 篇）｜C：備用（8 篇
 
 - **引用原因／對本研究的用途：** 可作共模／差模抵消的理論引用，解釋為何改變電流路徑或耦合阻抗能改善隔離。
 - **建議引用位置：** 設計原理
+- **性能比較分類：** 不列入性能比較。可依原有章節用途引用；不作低姿態背蓋四埠性能表的比較對象。
 - **原文依據與研究成果：** 對稱雙天線的共模與差模阻抗相等時，理論上可消除互耦；以偶極與 PIFA 驗證。
 - **原文位置（PDF 頁碼）：** 1；摘要、第二節
 - 引用注意： 四埠模型需滿足對稱及激發條件；不能僅憑 S21 低便證明 CM=DM。
@@ -344,6 +393,7 @@ A：核心推薦（15 篇）｜B：輔助引用（16 篇）｜C：備用（8 篇
 
 - **引用原因／對本研究的用途：** 提供電耦合與磁耦合抵消的原理依據，與 Tian 彎折槽文獻配合引用。
 - **建議引用位置：** 設計原理
+- **性能比較分類：** 不列入性能比較。可依原有章節用途引用；不作低姿態背蓋四埠性能表的比較對象。
 - **原文依據與研究成果：** 開口環以感性線與容性間隙建立磁／電耦合路徑；−10 dB 匹配 2.3–2.9 GHz，隔離 >20 dB。
 - **原文位置（PDF 頁碼）：** 1；摘要、理論分析
 - 引用注意： 實例是單極天線，頻段與本研究不同；只引用機制，非直接性能比較。
@@ -356,6 +406,7 @@ A：核心推薦（15 篇）｜B：輔助引用（16 篇）｜C：備用（8 篇
 
 - **引用原因／對本研究的用途：** 比較金屬柵欄抑制近場及表面波耦合的替代技術。
 - **建議引用位置：** 設計原理、文獻回顧
+- **性能比較分類：** 不列入性能比較。可依原有章節用途引用；不作低姿態背蓋四埠性能表的比較對象。
 - **原文依據與研究成果：** 延伸 fence strip 由金屬條及七短路針組成；−10 dB 3.3–3.6 GHz；隔離 ≥51 dB，ECC ≤0.002，高度 0.08λ0。
 - **原文位置（PDF 頁碼）：** 1；摘要
 - 引用注意： 雙貼片且較厚；51 dB 是其操作頻帶結果，不代表本研究能達到。
@@ -367,7 +418,8 @@ A：核心推薦（15 篇）｜B：輔助引用（16 篇）｜C：備用（8 篇
 [原文 PDF](01_Research%20Papers/Efficiency%20Analysis%20of%20Parasitic%20Common%20and%20Differential%20Modes%20for%20Ultrathin%20Circularly%20Polarized%20Microstrip%20Antenna.pdf) · [DOI](https://doi.org/10.1109/TAP.2025.3526902)
 
 - **引用原因／對本研究的用途：** 低姿態展頻時應同時觀察效率，不可只看反射係數；適合結果討論中的限制。
-- **建議引用位置：** 結果討論
+- **建議引用位置：** 效率理論、結果討論
+- **性能比較分類：** 不列入性能比較。效率與寄生模態理論，僅供結果討論，不列入 2.5 性能比較。
 - **原文依據與研究成果：** 極薄圓極化微帶天線的寄生差模可能造成效率凹陷；寄生共模可改善帶內凹陷，實驗 CP 頻寬 3.5%，效率 >68%。
 - **原文位置（PDF 頁碼）：** 1；摘要
 - 引用注意： 以圓極化天線為例；不等同本研究線極化／多埠機制。
@@ -380,6 +432,7 @@ A：核心推薦（15 篇）｜B：輔助引用（16 篇）｜C：備用（8 篇
 
 - **引用原因／對本研究的用途：** 說明缺陷地結構與多槽能調整共振及抑制耦合，適合地層設計相關回顧。
 - **建議引用位置：** 文獻回顧、設計原理
+- **性能比較分類：** 不列入性能比較。可依原有章節用途引用；不作低姿態背蓋四埠性能表的比較對象。
 - **原文依據與研究成果：** 八單元 FR4 手持裝置，修正 U 槽及地層槽；VSWR 2:1 3.25–4.49 GHz，隔離 14.5 dB，效率 >70%。
 - **原文位置（PDF 頁碼）：** 1–3；圖 1–3
 - 引用注意： 手機板邊配置與本研究背蓋不同；VSWR 2:1 約 −9.54 dB。
@@ -392,6 +445,7 @@ A：核心推薦（15 篇）｜B：輔助引用（16 篇）｜C：備用（8 篇
 
 - **引用原因／對本研究的用途：** 支持地層開槽及不同電流路徑形成多共振，補充手機 DGS 方法。
 - **建議引用位置：** 文獻回顧、設計原理
+- **性能比較分類：** 不列入性能比較。可依原有章節用途引用；不作低姿態背蓋四埠性能表的比較對象。
 - **原文依據與研究成果：** 八單元 T 槽及反 C 槽，3.25–4.49 GHz；隔離 14.5 dB、ECC <0.025、效率 >60%。
 - **原文位置（PDF 頁碼）：** 1–3；圖 1–3
 - 引用注意： 與 Abdullah 2024 數值相近但 DOI、結構不同；不是重複文獻。
@@ -404,6 +458,7 @@ A：核心推薦（15 篇）｜B：輔助引用（16 篇）｜C：備用（8 篇
 
 - **引用原因／對本研究的用途：** 提供多埠共享輻射體、正交模態解耦的例子。
 - **建議引用位置：** 文獻回顧、設計原理
+- **性能比較分類：** 不列入性能比較。可依原有章節用途引用；不作低姿態背蓋四埠性能表的比較對象。
 - **原文依據與研究成果：** 三種正交模態在雙貼片形成極化多樣性；六埠實測 −6 dB 4.8–5.0 GHz，隔離 >30 dB。
 - **原文位置（PDF 頁碼）：** 1；摘要
 - 引用注意： 窄頻、三埠模組，不直接比較四埠寬頻。
@@ -416,6 +471,7 @@ A：核心推薦（15 篇）｜B：輔助引用（16 篇）｜C：備用（8 篇
 
 - **引用原因／對本研究的用途：** 補充多模態與雙頻隔離的解法，與寬頻連續涵蓋設計形成對照。
 - **建議引用位置：** 文獻回顧、設計原理
+- **性能比較分類：** 不列入性能比較。可依原有章節用途引用；不作低姿態背蓋四埠性能表的比較對象。
 - **原文依據與研究成果：** 彎折環與 T 形單極形成多組正交同相／反相模態；雙頻 3.3–3.6、4.4–5.0 GHz；八埠隔離 >12.8 dB。
 - **原文位置（PDF 頁碼）：** 1–3；圖 1–6
 - 引用注意： 雙頻非連續頻寬，不要以兩頻段總跨度作分數頻寬。
@@ -428,6 +484,7 @@ A：核心推薦（15 篇）｜B：輔助引用（16 篇）｜C：備用（8 篇
 
 - **引用原因／對本研究的用途：** 支持接地金屬針與對稱面耦合控制，可作解耦技術綜述。
 - **建議引用位置：** 設計原理、文獻回顧
+- **性能比較分類：** 不列入性能比較。可依原有章節用途引用；不作低姿態背蓋四埠性能表的比較對象。
 - **原文依據與研究成果：** 對稱面接地 coupling pins 調整 CM／DM 阻抗，雙埠 4.8–4.9 GHz 隔離約 25–50 dB。
 - **原文位置（PDF 頁碼）：** 1；摘要
 - 引用注意： 窄頻高隔離不能與寬頻最差隔離直接比較。
@@ -440,6 +497,7 @@ A：核心推薦（15 篇）｜B：輔助引用（16 篇）｜C：備用（8 篇
 
 - **引用原因／對本研究的用途：** 說明四埠共享貼片、間隙耦合短路條及低相關輻射概念，可作早期技術演進。
 - **建議引用位置：** 文獻回顧、設計原理
+- **性能比較分類：** 不列入性能比較。可依原有章節用途引用；不作低姿態背蓋四埠性能表的比較對象。
 - **原文依據與研究成果：** 環形貼片四埠 3.3–5.0 GHz（41%），高度 10 mm，直徑 56 mm；效率 >約84%，ECC <0.05。
 - **原文位置（PDF 頁碼）：** 1–2；圖 1–3
 - 引用注意： 接取點用天線，非超薄手機背蓋；不列為直接尺寸對照。
@@ -451,7 +509,8 @@ A：核心推薦（15 篇）｜B：輔助引用（16 篇）｜C：備用（8 篇
 [原文 PDF](01_Research%20Papers/Investigation%20on%20the%20Radiation%20Efficiency%20Local%20Minimum%20in%20Open-Slot%20and%20T-Shaped%20Antennas.pdf) · [DOI](https://doi.org/10.1109/TAP.2021.3060137)
 
 - **引用原因／對本研究的用途：** 若實際效率曲線出現凹陷，可用作分析效率與阻抗匹配不同步的理論背景。
-- **建議引用位置：** 結果討論
+- **建議引用位置：** 效率理論、結果討論
+- **性能比較分類：** 不列入性能比較。僅作輻射效率局部極小值的機制分析；不列入 2.5 性能比較。需有相應效率及電流結果才引用。
 - **原文依據與研究成果：** 開槽與 T 形天線的輻射效率局部極小值與理想差模有關，位置由寄生部分決定。
 - **原文位置（PDF 頁碼）：** 1；摘要、第三至五節
 - 引用注意： 需以自己電流與效率結果支持，不能預設一定存在理想差模。
@@ -464,6 +523,7 @@ A：核心推薦（15 篇）｜B：輔助引用（16 篇）｜C：備用（8 篇
 
 - **引用原因／對本研究的用途：** 證明槽與連接線可同時改善頻寬及隔離，適合討論寬頻解耦的替代方案。
 - **建議引用位置：** 文獻回顧、設計原理
+- **性能比較分類：** 不列入性能比較。可依原有章節用途引用；不作低姿態背蓋四埠性能表的比較對象。
 - **原文依據與研究成果：** 連接線形成頂部槽，奇／偶模分別抵消低／高頻耦合；28 × 7 × 1.8 mm³ 天線對覆蓋 3.3–5.0 GHz；八埠隔離 >10.8 dB、ECC <0.14。
 - **原文位置（PDF 頁碼）：** 1；摘要
 - 引用注意： 金屬邊框天線對而非背蓋貼片。
@@ -476,6 +536,7 @@ A：核心推薦（15 篇）｜B：輔助引用（16 篇）｜C：備用（8 篇
 
 - **引用原因／對本研究的用途：** 提供傳統板緣 MIMO 的背景，對比背蓋天線利用不同空間。
 - **建議引用位置：** 緒論、文獻回顧
+- **性能比較分類：** 不列入性能比較。可依原有章節用途引用；不作低姿態背蓋四埠性能表的比較對象。
 - **原文依據與研究成果：** 八個平面環形單元分布手機板緣；箭頭形解耦條改善匹配與隔離，3.2–4 GHz。
 - **原文位置（PDF 頁碼）：** 1–3；圖 1、5、6
 - 引用注意： 環形板緣配置，不是背蓋貼片；不必與其他邊框研究重複堆疊。
@@ -488,6 +549,7 @@ A：核心推薦（15 篇）｜B：輔助引用（16 篇）｜C：備用（8 篇
 
 - **引用原因／對本研究的用途：** 說明傳統手機邊框的寬頻 MIMO 與共用輻射體正交模解耦，作背蓋研究動機的對照。
 - **建議引用位置：** 緒論、文獻回顧
+- **性能比較分類：** 不列入性能比較。可依原有章節用途引用；不作低姿態背蓋四埠性能表的比較對象。
 - **原文依據與研究成果：** 正交單極／偶極及槽／開槽模態結合，天線對 3.3–5.0 GHz 隔離 >21 dB；八埠隔離 >12 dB、ECC <0.11。
 - **原文位置（PDF 頁碼）：** 1–2；圖 1
 - 引用注意： 邊框結構，不應列入同類背蓋尺寸比較。
@@ -500,6 +562,7 @@ A：核心推薦（15 篇）｜B：輔助引用（16 篇）｜C：備用（8 篇
 
 - **引用原因／對本研究的用途：** 說明多支路展頻與自隔離，以及手機空間受限下的傳統邊框解法。
 - **建議引用位置：** 緒論、文獻回顧
+- **性能比較分類：** 不列入性能比較。可依原有章節用途引用；不作低姿態背蓋四埠性能表的比較對象。
 - **原文依據與研究成果：** 八單元 N77 3.3–4.2 GHz；蛇形單極支路及反 U 自隔離支路分別產生共振。
 - **原文位置（PDF 頁碼）：** 1–3；圖 1–3
 - 引用注意： 應用頻率較低，非直接背蓋比較。
@@ -512,6 +575,7 @@ A：核心推薦（15 篇）｜B：輔助引用（16 篇）｜C：備用（8 篇
 
 - **引用原因／對本研究的用途：** 可支持對稱四埠布局、地層與多槽的寬頻解耦設計。
 - **建議引用位置：** 文獻回顧、設計原理
+- **性能比較分類：** 不列入性能比較。可依原有章節用途引用；不作低姿態背蓋四埠性能表的比較對象。
 - **原文依據與研究成果：** 39 × 39 × 1.6 mm³ 四單元正交排列與階梯解耦，2.30–13.75 GHz，但三個陷波 3.25–3.75、5.08–5.90、7.06–7.95 GHz；互耦 <−22 dB。
 - **原文位置（PDF 頁碼）：** 1–2；摘要、第二節
 - 引用注意： 刻意排除 7.06–7.95 GHz，與本研究連續覆蓋目標不同；不可把全跨度當連續頻寬。
@@ -524,6 +588,7 @@ A：核心推薦（15 篇）｜B：輔助引用（16 篇）｜C：備用（8 篇
 
 - **引用原因／對本研究的用途：** 作為多共振合併拓寬阻抗頻寬，以及槽和短路針調頻的原理參考。
 - **建議引用位置：** 設計原理
+- **性能比較分類：** 不列入性能比較。可依原有章節用途引用；不作低姿態背蓋四埠性能表的比較對象。
 - **原文依據與研究成果：** 短路針拉近 TM10、TM12 共振，中央槽引入第三模態；頻寬約 55%（1.62–2.85 GHz），厚約 0.06λ0。
 - **原文位置（PDF 頁碼）：** 1–2；圖 1–3
 - 引用注意： 差分饋入單天線，不適合當作四埠背蓋整體性能對照。
@@ -536,6 +601,7 @@ A：核心推薦（15 篇）｜B：輔助引用（16 篇）｜C：備用（8 篇
 
 - **引用原因／對本研究的用途：** 用於說明狹槽改變電流分布並引入額外模態，支持貼片展頻的設計動機。
 - **建議引用位置：** 設計原理
+- **性能比較分類：** 不列入性能比較。可依原有章節用途引用；不作低姿態背蓋四埠性能表的比較對象。
 - **原文依據與研究成果：** 四金屬條與三槽組合 TM10、反相 TM20，Y 形孔徑耦合饋入；−10 dB 頻寬 41%，高度 0.06λ0。
 - **原文位置（PDF 頁碼）：** 1–2；圖 1–2
 - 引用注意： 其高度及饋入方式不同；不得直接認定本研究也是 TM20。
@@ -548,6 +614,7 @@ A：核心推薦（15 篇）｜B：輔助引用（16 篇）｜C：備用（8 篇
 
 - **引用原因／對本研究的用途：** 若需說明背蓋多埠集成或超材料解耦的其他做法，可以引用。
 - **建議引用位置：** 文獻回顧（備用）
+- **性能比較分類：** 不列入性能比較。12 埠圓極化雙頻背蓋天線，埠數、極化與目標頻段差異大；備用，不列入主要或補充性能比較。
 - **原文依據與研究成果：** 12 埠手機背蓋圓極化；−6 dB 雙頻 2.1–3.2、5–5.5 GHz，隔離 ≥18 dB。
 - **原文位置（PDF 頁碼）：** 1–2；摘要、圖 3
 - 引用注意： 其摘要列舉 n77、n258 與實測頻帶不一致；不要轉述為完整覆蓋；若不研究 CP 則非核心。
@@ -560,6 +627,7 @@ A：核心推薦（15 篇）｜B：輔助引用（16 篇）｜C：備用（8 篇
 
 - **引用原因／對本研究的用途：** 如果討論地板電流與小淨空寬頻，可補充不同終端案例。
 - **建議引用位置：** 文獻回顧（備用）
+- **性能比較分類：** 不列入性能比較。可依原有章節用途引用；不作低姿態背蓋四埠性能表的比較對象。
 - **原文依據與研究成果：** 全金屬筆電鉸鏈 π 形條激發地板電流；−10 dB 2.24–2.55、4.94–7.5 GHz；效率 >79%、>66%。
 - **原文位置（PDF 頁碼）：** 1；摘要
 - 引用注意： 筆電與手機尺度不同，不列直接性能對照。
@@ -572,6 +640,7 @@ A：核心推薦（15 篇）｜B：輔助引用（16 篇）｜C：備用（8 篇
 
 - **引用原因／對本研究的用途：** 若未來探討可切換頻段或主動調諧，可作延伸參考。
 - **建議引用位置：** 延伸方向（備用）
+- **性能比較分類：** 不列入性能比較。可依原有章節用途引用；不作低姿態背蓋四埠性能表的比較對象。
 - **原文依據與研究成果：** 26 × 26 × 0.8 mm³ 四單元可重構設計切換 3.5 或 5.2 GHz；隔離約 25／21 dB。
 - **原文位置（PDF 頁碼）：** 1；摘要
 - 引用注意： 可切換不等於同時寬頻；目前若無 PIN 開關不建議作核心引用。
@@ -584,6 +653,7 @@ A：核心推薦（15 篇）｜B：輔助引用（16 篇）｜C：備用（8 篇
 
 - **引用原因／對本研究的用途：** 頻率接近，可補充手機背蓋與 FPC 可容納超薄天線。
 - **建議引用位置：** 文獻回顧（備用）
+- **性能比較分類：** 不列入性能比較。可依原有章節用途引用；不作低姿態背蓋四埠性能表的比較對象。
 - **原文依據與研究成果：** LCP 柔性製程、交叉槽與相位饋入，低姿態 0.015λ0；需求頻帶 6.30–6.80、7.75–8.10 GHz，隔離需求 17 dB。
 - **原文位置（PDF 頁碼）：** 1；摘要、圖 1
 - 引用注意： 定位 UWB／圓極化而非 6G 通訊；兩頻段非連續。
@@ -596,6 +666,7 @@ A：核心推薦（15 篇）｜B：輔助引用（16 篇）｜C：備用（8 篇
 
 - **引用原因／對本研究的用途：** 需要傳統側框空間限制的補充案例時才引用。
 - **建議引用位置：** 緒論（備用）
+- **性能比較分類：** 不列入性能比較。可依原有章節用途引用；不作低姿態背蓋四埠性能表的比較對象。
 - **原文依據與研究成果：** 八單元側框，150 × 75 × 7 mm³；主工作頻帶 3.4–3.6 GHz，隔離約 >12 dB，ECC <0.1。
 - **原文位置（PDF 頁碼）：** 1–2；摘要
 - 引用注意： 較窄頻且高度不同；若已有更貼近的邊框研究可省略。
@@ -608,6 +679,7 @@ A：核心推薦（15 篇）｜B：輔助引用（16 篇）｜C：備用（8 篇
 
 - **引用原因／對本研究的用途：** 只有討論多埠可重構或切換式隔離網路時有用。
 - **建議引用位置：** 延伸方向（備用）
+- **性能比較分類：** 不列入性能比較。可依原有章節用途引用；不作低姿態背蓋四埠性能表的比較對象。
 - **原文依據與研究成果：** 46 × 20 × 1.6 mm³ 四埠槽天線，MEMS 切換四埠 5 GHz 或 2+2 埠 2.4／5 GHz。
 - **原文位置（PDF 頁碼）：** 1–2；摘要、圖 1
 - 引用注意： 目前固定結構寬頻研究不需引用；不可將切換頻帶合併。
@@ -620,6 +692,7 @@ A：核心推薦（15 篇）｜B：輔助引用（16 篇）｜C：備用（8 篇
 
 - **引用原因／對本研究的用途：** 若專門討論多支路共振或 GNSS 整合才有用途。
 - **建議引用位置：** 延伸方向（備用）
+- **性能比較分類：** 不列入性能比較。可依原有章節用途引用；不作低姿態背蓋四埠性能表的比較對象。
 - **原文依據與研究成果：** 支路及短路寄生條形成四共振；GNSS 圓極化軸比頻帶 1540–1630 MHz。
 - **原文位置（PDF 頁碼）：** 1–2；摘要、圖 1–4
 - 引用注意： 不同年代、頻段與應用；目前不建議列入核心參考。
@@ -632,6 +705,7 @@ A：核心推薦（15 篇）｜B：輔助引用（16 篇）｜C：備用（8 篇
 
 - **引用原因／對本研究的用途：** 若討論主動調諧的未來工作，或槽長影響共振的例子，可引用。
 - **建議引用位置：** 延伸方向（備用）
+- **性能比較分類：** 不列入性能比較。可依原有章節用途引用；不作低姿態背蓋四埠性能表的比較對象。
 - **原文依據與研究成果：** 五個 PIN 二極體調整地層槽有效長度；九種可切換頻率 1.98–3.59 GHz。
 - **原文位置（PDF 頁碼）：** 1–2；圖 1、表 I
 - 引用注意： 單天線、主動切換且頻帶較低；與本研究不同。
