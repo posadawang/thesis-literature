@@ -1,12 +1,12 @@
 # 碩論文獻管理｜5G / 6G 低姿態四埠背蓋 MIMO 天線
 
-共 39 篇，按引用優先順序分類。已核對 GitHub 中 39 份 PDF 檔案路徑。點擊原文 PDF 或 DOI 閱讀；實際存取仍依儲存庫權限與出版社授權。2026/12/15 新增三篇 6G 上中頻核心文獻。1.1 前言暫不列引用，正式引用從 1.2 文獻探討開始。
+共 48 篇（39 份原有 GitHub PDF＋9 篇新增 DOI 連結），按引用優先順序分類。2026/12/15 ZIP 批次已去重；新增文獻不存放 PDF 本體，透過出版社網址閱讀，全文可能須學校授權。1.1 前言暫不列引用，正式引用從 1.2 文獻探討開始。
 
 另附 [HTML 管理介面](index.html)（下載後可在瀏覽器開啟，含搜尋與篩選）。GitHub 私人儲存庫不直接執行 HTML；本 README 是可直接在線閱讀的主要介面。
 
 此資料庫包含校園授權下載的論文，僅供本人合法研究使用。請保持儲存庫為 Private，不要公開全文。
 
-A：核心推薦（15 篇）｜B：輔助引用（16 篇）｜C：備用（8 篇）
+A：核心推薦（19 篇）｜B：輔助引用（21 篇）｜C：備用（8 篇）
 
 識別碼 Pxx 並非正式引用編號。頁碼以 PDF 第一頁為 1。
 
@@ -16,14 +16,16 @@ A：核心推薦（15 篇）｜B：輔助引用（16 篇）｜C：備用（8 篇
 
 | 章節 | 已確認／目標 | 候選文獻 |
 |---|---:|---:|
-| 1.2.1 智慧型手機多天線之設計 | 1/4 | 12 篇 |
-| 1.2.2 寬頻MIMO天線之設計 | 2/5 | 19 篇 |
-| 1.2.3 低姿態手機背蓋MIMO天線之設計 | 5/6 | 13 篇 |
-| 1.2.4 多天線隔離技術之探討 | 1/4 | 19 篇 |
+| 1.2.1 智慧型手機多天線之設計 | 1/4 | 14 篇 |
+| 1.2.2 寬頻MIMO天線之設計 | 2/5 | 25 篇 |
+| 1.2.3 低姿態手機背蓋MIMO天線之設計 | 5/6 | 19 篇 |
+| 1.2.4 多天線隔離技術之探討 | 1/4 | 27 篇 |
 | 其他／備用文獻 | — | 8 篇 |
 
-### 1.2.1 智慧型手機多天線之設計（12 篇）
+### 1.2.1 智慧型手機多天線之設計（14 篇）
 
+- B · P48 · **Yong-Ling Ban** · [4G/5G Multiple Antennas for Future Multi-Mode Smartphone Applications](https://doi.org/10.1109/ACCESS.2016.2582786) · DOI 原文（無 GitHub PDF）
+- B · P49 · **Jian Dong** · [Design of a Twelve-Port MIMO Antenna System for Multi-Mode 4G/5G Smartphone Applications Based on Characteristic Mode Analysis](https://doi.org/10.1109/ACCESS.2020.2994068) · DOI 原文（無 GitHub PDF）
 - A · P41 · **Kin-Lu Wong** · [Low-Profile Compact 8-Port MIMO Antenna Module and Its 1 × 2 Array for 6G 16 × 8 Device MIMO Application](https://github.com/posadawang/thesis-literature/blob/main/01_Research%20Papers/Low-Profile_Compact_8-Port_MIMO_Antenna_Module_and_Its_1__2_Array_for_6G_16__8_Device_MIMO_Application.pdf) · [DOI](https://doi.org/10.1109/ACCESS.2023.3338731)
 - A · P25 · **Kin-Lu Wong** · [Low-Profile Four-Port MIMO Antenna Module Based 16-Port Closely-Spaced 2 × 2 Module Array for 6G Upper Mid-Band Mobile Devices](https://github.com/posadawang/thesis-literature/blob/main/01_Research%20Papers/Low-Profile%20Four-Port%20MIMO%20Antenna%20Module%20Based%2016-Port%20Closely-Spaced%202%20%C3%97%202%20Module%20Array%20for%206G%20Upper%20Mid-Band%20Mobile%20Devices.pdf) · [DOI](https://doi.org/10.1109/ACCESS.2023.3322730)
 - A · P22 · **Kin-Lu Wong** · [Hybrid MIMO Antennas Comprising Ultra-Wideband Frame Conjoined Two-Antenna Elements in 3.3-8.4 GHz and Low-Profile Backcover Four-Antenna Module in 6.425-8.4 GHz for 5G/6G Smartphones](https://github.com/posadawang/thesis-literature/blob/main/01_Research%20Papers/Hybrid%20MIMO%20Antennas%20Comprising%20Ultra-Wideband%20Frame%20Conjoined%20Two-Antenna%20Elements%20in%203.3-8.4%20GHz%20and%20Low-Profile%20Backcover%20Four-Antenna%20Module%20in%206.425-8.4%20GHz%20for%205G%EF%BC%8F6G%20Smartphones.pdf) · [DOI](https://doi.org/10.1109/ACCESS.2025.3573721)
@@ -37,8 +39,14 @@ A：核心推薦（15 篇）｜B：輔助引用（16 篇）｜C：備用（8 篇
 - C · P01 · **Asif Khan** · [A 12-Port Circularly Polarized Dual-Band Back-Cover MIMO Antenna for 5G Smartphones](https://github.com/posadawang/thesis-literature/blob/main/01_Research%20Papers/A%2012-Port%20Circularly%20Polarized%20Dual-Band%20Back-Cover%20MIMO%20Antenna%20for%205G%20Smartphones.pdf) · [DOI](https://doi.org/10.1109/LAWP.2025.3549463)
 - C · P18 · **Saad Hassan Kiani** · [Eight Element Side Edged Framed MIMO Antenna Array for Future 5G Smart Phones](https://github.com/posadawang/thesis-literature/blob/main/01_Research%20Papers/Eight%20Element%20Side%20Edged%20Framed%20MIMO%20Antenna%20Array%20for%20Future%205G%20Smart%20Phones.pdf) · [DOI](https://doi.org/10.3390/mi11110956)
 
-### 1.2.2 寬頻MIMO天線之設計（19 篇）
+### 1.2.2 寬頻MIMO天線之設計（25 篇）
 
+- A · P42 · **Kin-Lu Wong** · [Extremely Low-Profile Four-Antenna Module Covering U6 GHz Band and Its Extreme Receive Antennas-Aided MIMO Application for 6G Mobile Devices](https://doi.org/10.1109/ACCESS.2025.3606909) · DOI 原文（無 GitHub PDF）
+- A · P43 · **Le Chang** · [Miniaturized Wideband Four-Antenna Module Based on Dual-Mode PIFA for 5G 4 × 4 MIMO Applications](https://doi.org/10.1109/TAP.2021.3069490) · DOI 原文（無 GitHub PDF）
+- A · P44 · **Imee Ristika Rahmi Barani** · [Low-Profile Wideband Conjoined Open-Slot Antennas Fed by Grounded Coplanar Waveguides for 4 × 4 5G MIMO Operation](https://doi.org/10.1109/TAP.2019.2957967) · DOI 原文（無 GitHub PDF）
+- A · P45 · **Da Qing Liu** · [An Extremely Low-Profile Wideband MIMO Antenna for 5G Smartphones](https://doi.org/10.1109/TAP.2019.2908261) · DOI 原文（無 GitHub PDF）
+- B · P46 · **Kin-Lu Wong** · [Wideband Low-Profile Eight-Port Eight-Wave Annular-Ring Patch Antenna Based on Using Eight Dual-Shorted Dual-Resonant Ring Sectors for 8 × 8 MIMO Mobile Devices](https://doi.org/10.1109/ACCESS.2022.3232606) · DOI 原文（無 GitHub PDF）
+- B · P49 · **Jian Dong** · [Design of a Twelve-Port MIMO Antenna System for Multi-Mode 4G/5G Smartphone Applications Based on Characteristic Mode Analysis](https://doi.org/10.1109/ACCESS.2020.2994068) · DOI 原文（無 GitHub PDF）
 - A · P39 · **Kin-Lu Wong** · [Wideband 4-Port Patch Antenna Module Based Compact 8-Port Two-Module Antenna for 6G Upper Mid-Band 8 × 4 Device MIMO With Enhanced Spectral Efficiency](https://github.com/posadawang/thesis-literature/blob/main/01_Research%20Papers/Wideband_4-Port_Patch_Antenna_Module_Based_Compact_8-Port_Two-Module_Antenna_for_6G_Upper_Mid-Band_8__4_Device_MIMO_With_Enhanced_Spectral_Efficiency.pdf) · [DOI](https://doi.org/10.1109/ACCESS.2024.3419549)
 - A · P22 · **Kin-Lu Wong** · [Hybrid MIMO Antennas Comprising Ultra-Wideband Frame Conjoined Two-Antenna Elements in 3.3-8.4 GHz and Low-Profile Backcover Four-Antenna Module in 6.425-8.4 GHz for 5G/6G Smartphones](https://github.com/posadawang/thesis-literature/blob/main/01_Research%20Papers/Hybrid%20MIMO%20Antennas%20Comprising%20Ultra-Wideband%20Frame%20Conjoined%20Two-Antenna%20Elements%20in%203.3-8.4%20GHz%20and%20Low-Profile%20Backcover%20Four-Antenna%20Module%20in%206.425-8.4%20GHz%20for%205G%EF%BC%8F6G%20Smartphones.pdf) · [DOI](https://doi.org/10.1109/ACCESS.2025.3573721)
 - A · P32 · **Xiaoying Tian** · [Shared-Radiator Wideband Grounded Patch Antenna Pair With Bending Slot for Mobile Terminals](https://github.com/posadawang/thesis-literature/blob/main/01_Research%20Papers/Shared-Radiator%20Wideband%20Grounded%20Patch%20Antenna%20Pair%20With%20Bending%20Slot%20for%20Mobile%20Terminals.pdf) · [DOI](https://doi.org/10.1109/TAP.2023.3338780)
@@ -59,8 +67,14 @@ A：核心推薦（15 篇）｜B：輔助引用（16 篇）｜C：備用（8 篇
 - B · P03 · **Neng-Wu Liu** · [A Low-Profile Differentially Fed Microstrip Patch Antenna With Broad Impedance Bandwidth Under Triple-Mode Resonance](https://github.com/posadawang/thesis-literature/blob/main/01_Research%20Papers/A%20Low-Profile%20Differentially%20Fed%20Microstrip%20Patch%20Antenna%20With%20Broad%20Impedance%20Bandwidth%20Under%20Triple-Mode%20Resonance.pdf) · [DOI](https://doi.org/10.1109/LAWP.2018.2850045)
 - B · P10 · **Wangyu Sun** · [Broadband and Low-Profile Microstrip Antenna Using Strip-Slot Hybrid Structure](https://github.com/posadawang/thesis-literature/blob/main/01_Research%20Papers/Broadband%20and%20Low-Profile%20Microstrip%20Antenna%20Using%20Strip-Slot%20Hybrid%20Structure.pdf) · [DOI](https://doi.org/10.1109/LAWP.2017.2763987)
 
-### 1.2.3 低姿態手機背蓋MIMO天線之設計（13 篇）
+### 1.2.3 低姿態手機背蓋MIMO天線之設計（19 篇）
 
+- A · P42 · **Kin-Lu Wong** · [Extremely Low-Profile Four-Antenna Module Covering U6 GHz Band and Its Extreme Receive Antennas-Aided MIMO Application for 6G Mobile Devices](https://doi.org/10.1109/ACCESS.2025.3606909) · DOI 原文（無 GitHub PDF）
+- A · P43 · **Le Chang** · [Miniaturized Wideband Four-Antenna Module Based on Dual-Mode PIFA for 5G 4 × 4 MIMO Applications](https://doi.org/10.1109/TAP.2021.3069490) · DOI 原文（無 GitHub PDF）
+- A · P44 · **Imee Ristika Rahmi Barani** · [Low-Profile Wideband Conjoined Open-Slot Antennas Fed by Grounded Coplanar Waveguides for 4 × 4 5G MIMO Operation](https://doi.org/10.1109/TAP.2019.2957967) · DOI 原文（無 GitHub PDF）
+- A · P45 · **Da Qing Liu** · [An Extremely Low-Profile Wideband MIMO Antenna for 5G Smartphones](https://doi.org/10.1109/TAP.2019.2908261) · DOI 原文（無 GitHub PDF）
+- B · P46 · **Kin-Lu Wong** · [Wideband Low-Profile Eight-Port Eight-Wave Annular-Ring Patch Antenna Based on Using Eight Dual-Shorted Dual-Resonant Ring Sectors for 8 × 8 MIMO Mobile Devices](https://doi.org/10.1109/ACCESS.2022.3232606) · DOI 原文（無 GitHub PDF）
+- B · P47 · **Kin-Lu Wong** · [Integrated Four Low-Profile Shorted Patch Dual-Band WLAN MIMO Antennas for Mobile Device Applications](https://doi.org/10.1109/TAP.2020.3037797) · DOI 原文（無 GitHub PDF）
 - A · P39 · **Kin-Lu Wong** · [Wideband 4-Port Patch Antenna Module Based Compact 8-Port Two-Module Antenna for 6G Upper Mid-Band 8 × 4 Device MIMO With Enhanced Spectral Efficiency](https://github.com/posadawang/thesis-literature/blob/main/01_Research%20Papers/Wideband_4-Port_Patch_Antenna_Module_Based_Compact_8-Port_Two-Module_Antenna_for_6G_Upper_Mid-Band_8__4_Device_MIMO_With_Enhanced_Spectral_Efficiency.pdf) · [DOI](https://doi.org/10.1109/ACCESS.2024.3419549)
 - A · P40 · **Kin-Lu Wong** · [Upper Mid-Band Low-Profile Linear Four-Antenna Module and Its MIMO Performance for 6G Mobile Device Applications](https://github.com/posadawang/thesis-literature/blob/main/01_Research%20Papers/Upper_Mid-Band_Low-Profile_Linear_Four-Antenna_Module_and_Its_MIMO_Performance_for_6G_Mobile_Device_Applications.pdf) · [DOI](https://doi.org/10.1109/ACCESS.2025.3640691)
 - A · P41 · **Kin-Lu Wong** · [Low-Profile Compact 8-Port MIMO Antenna Module and Its 1 × 2 Array for 6G 16 × 8 Device MIMO Application](https://github.com/posadawang/thesis-literature/blob/main/01_Research%20Papers/Low-Profile_Compact_8-Port_MIMO_Antenna_Module_and_Its_1__2_Array_for_6G_16__8_Device_MIMO_Application.pdf) · [DOI](https://doi.org/10.1109/ACCESS.2023.3338731)
@@ -75,8 +89,16 @@ A：核心推薦（15 篇）｜B：輔助引用（16 篇）｜C：備用（8 篇
 - A · P36 · **Wei Hu** · [Wideband Back-Cover Antenna Design Using Dual Characteristic Modes With High Isolation for 5G MIMO Smartphone](https://github.com/posadawang/thesis-literature/blob/main/01_Research%20Papers/Wideband%20Back-Cover%20Antenna%20Design%20Using%20Dual%20Characteristic%20Modes%20With%20High%20Isolation%20for%205G%20MIMO%20Smartphone.pdf) · [DOI](https://doi.org/10.1109/TAP.2022.3145456)
 - C · P01 · **Asif Khan** · [A 12-Port Circularly Polarized Dual-Band Back-Cover MIMO Antenna for 5G Smartphones](https://github.com/posadawang/thesis-literature/blob/main/01_Research%20Papers/A%2012-Port%20Circularly%20Polarized%20Dual-Band%20Back-Cover%20MIMO%20Antenna%20for%205G%20Smartphones.pdf) · [DOI](https://doi.org/10.1109/LAWP.2025.3549463)
 
-### 1.2.4 多天線隔離技術之探討（19 篇）
+### 1.2.4 多天線隔離技術之探討（27 篇）
 
+- A · P43 · **Le Chang** · [Miniaturized Wideband Four-Antenna Module Based on Dual-Mode PIFA for 5G 4 × 4 MIMO Applications](https://doi.org/10.1109/TAP.2021.3069490) · DOI 原文（無 GitHub PDF）
+- A · P44 · **Imee Ristika Rahmi Barani** · [Low-Profile Wideband Conjoined Open-Slot Antennas Fed by Grounded Coplanar Waveguides for 4 × 4 5G MIMO Operation](https://doi.org/10.1109/TAP.2019.2957967) · DOI 原文（無 GitHub PDF）
+- A · P45 · **Da Qing Liu** · [An Extremely Low-Profile Wideband MIMO Antenna for 5G Smartphones](https://doi.org/10.1109/TAP.2019.2908261) · DOI 原文（無 GitHub PDF）
+- B · P46 · **Kin-Lu Wong** · [Wideband Low-Profile Eight-Port Eight-Wave Annular-Ring Patch Antenna Based on Using Eight Dual-Shorted Dual-Resonant Ring Sectors for 8 × 8 MIMO Mobile Devices](https://doi.org/10.1109/ACCESS.2022.3232606) · DOI 原文（無 GitHub PDF）
+- B · P47 · **Kin-Lu Wong** · [Integrated Four Low-Profile Shorted Patch Dual-Band WLAN MIMO Antennas for Mobile Device Applications](https://doi.org/10.1109/TAP.2020.3037797) · DOI 原文（無 GitHub PDF）
+- B · P48 · **Yong-Ling Ban** · [4G/5G Multiple Antennas for Future Multi-Mode Smartphone Applications](https://doi.org/10.1109/ACCESS.2016.2582786) · DOI 原文（無 GitHub PDF）
+- B · P49 · **Jian Dong** · [Design of a Twelve-Port MIMO Antenna System for Multi-Mode 4G/5G Smartphone Applications Based on Characteristic Mode Analysis](https://doi.org/10.1109/ACCESS.2020.2994068) · DOI 原文（無 GitHub PDF）
+- B · P50 · **Amjad Iqbal** · [Modified U-Shaped Resonator as Decoupling Structure in MIMO Antenna](https://doi.org/10.3390/electronics9081321) · DOI 原文（無 GitHub PDF）
 - A · P39 · **Kin-Lu Wong** · [Wideband 4-Port Patch Antenna Module Based Compact 8-Port Two-Module Antenna for 6G Upper Mid-Band 8 × 4 Device MIMO With Enhanced Spectral Efficiency](https://github.com/posadawang/thesis-literature/blob/main/01_Research%20Papers/Wideband_4-Port_Patch_Antenna_Module_Based_Compact_8-Port_Two-Module_Antenna_for_6G_Upper_Mid-Band_8__4_Device_MIMO_With_Enhanced_Spectral_Efficiency.pdf) · [DOI](https://doi.org/10.1109/ACCESS.2024.3419549)
 - A · P32 · **Xiaoying Tian** · [Shared-Radiator Wideband Grounded Patch Antenna Pair With Bending Slot for Mobile Terminals](https://github.com/posadawang/thesis-literature/blob/main/01_Research%20Papers/Shared-Radiator%20Wideband%20Grounded%20Patch%20Antenna%20Pair%20With%20Bending%20Slot%20for%20Mobile%20Terminals.pdf) · [DOI](https://doi.org/10.1109/TAP.2023.3338780)
 - A · P27 · **Kin-Lu Wong** · [Low-Profile Wideband Four-Corner-Fed Square Patch Antenna for 5G MIMO Mobile Antenna Application](https://github.com/posadawang/thesis-literature/blob/main/01_Research%20Papers/Low-Profile%20Wideband%20Four-Corner-Fed%20Square%20Patch%20Antenna%20for%205G%20MIMO%20Mobile%20Antenna%20Application.pdf) · [DOI](https://doi.org/10.1109/LAWP.2021.3119753)
@@ -112,12 +134,14 @@ A：核心推薦（15 篇）｜B：輔助引用（16 篇）｜C：備用（8 篇
 
 ## 2.5 天線性能比較候選（更新）
 
-主要比較 7 篇（Wong 3 篇、Cheng、Qian、Tian、Hu 各一篇），補充比較 5 篇；其餘 27 篇不列入。分類與 A/B/C 引用價值獨立。候選不是最終引用名單。
+主要比較 9 篇，補充比較 8 篇；其餘 31 篇不列入。分類與 A/B/C 引用價值獨立。候選不是最終引用名單。
 
 ### 主要比較
 
 | ID | 文獻 | 比較理由與限制 |
 |---|---|---|
+| P42<br>**Kin-Lu Wong** | [Extremely Low-Profile Four-Antenna Module Covering U6 GHz Band and Its Extreme Receive Antennas-Aided MIMO Application for 6G Mobile Devices](https://doi.org/10.1109/ACCESS.2025.3606909) | 與現有四埠上中頻模組直接相關，尤其適合比較厚度；不因同作者而排除。 37 bps/Hz 為系統層級結果；目標頻帶與實際阻抗頻寬分開。 |
+| P43<br>**Le Chang** | [Miniaturized Wideband Four-Antenna Module Based on Dual-Mode PIFA for 5G 4 × 4 MIMO Applications](https://doi.org/10.1109/TAP.2021.3069490) | 非 Wong 團隊、背蓋四埠，適合主要比較。 圓形直徑不可直接與方形邊長比較；5G 較低頻帶須標示電氣尺寸。 |
 | P25<br>**Kin-Lu Wong** | [Low-Profile Four-Port MIMO Antenna Module Based 16-Port Closely-Spaced 2 × 2 Module Array for 6G Upper Mid-Band Mobile Devices](https://github.com/posadawang/thesis-literature/blob/main/01_Research%20Papers/Low-Profile%20Four-Port%20MIMO%20Antenna%20Module%20Based%2016-Port%20Closely-Spaced%202%20%C3%97%202%20Module%20Array%20for%206G%20Upper%20Mid-Band%20Mobile%20Devices.pdf) | 6G 四埠背蓋、0.9 mm、40 × 40 mm 接地層；最接近的結構基準。 |
 | P39<br>**Kin-Lu Wong** | [Wideband 4-Port Patch Antenna Module Based Compact 8-Port Two-Module Antenna for 6G Upper Mid-Band 8 × 4 Device MIMO With Enhanced Spectral Efficiency](https://github.com/posadawang/thesis-literature/blob/main/01_Research%20Papers/Wideband_4-Port_Patch_Antenna_Module_Based_Compact_8-Port_Two-Module_Antenna_for_6G_Upper_Mid-Band_8__4_Device_MIMO_With_Enhanced_Spectral_Efficiency.pdf) | 6G 上中頻四埠寬頻貼片；與 P25 形成相同應用下的寬頻比較。 |
 | P22<br>**Kin-Lu Wong** | [Hybrid MIMO Antennas Comprising Ultra-Wideband Frame Conjoined Two-Antenna Elements in 3.3-8.4 GHz and Low-Profile Backcover Four-Antenna Module in 6.425-8.4 GHz for 5G/6G Smartphones](https://github.com/posadawang/thesis-literature/blob/main/01_Research%20Papers/Hybrid%20MIMO%20Antennas%20Comprising%20Ultra-Wideband%20Frame%20Conjoined%20Two-Antenna%20Elements%20in%203.3-8.4%20GHz%20and%20Low-Profile%20Backcover%20Four-Antenna%20Module%20in%206.425-8.4%20GHz%20for%205G%EF%BC%8F6G%20Smartphones.pdf) | 5G/6G 混合天線中僅比較背蓋 B4A 四埠模組（Ports 5–8），不使用邊框頻寬。 |
@@ -130,6 +154,9 @@ A：核心推薦（15 篇）｜B：輔助引用（16 篇）｜C：備用（8 篇
 
 | ID | 文獻 | 比較理由與限制 |
 |---|---|---|
+| P44<br>**Imee Ristika Rahmi Barani** | [Low-Profile Wideband Conjoined Open-Slot Antennas Fed by Grounded Coplanar Waveguides for 4 × 4 5G MIMO Operation](https://doi.org/10.1109/TAP.2019.2957967) | 四埠背蓋相關，但開槽與地板配置有差異，列補充。 開槽輻射形式與貼片不同，整合大接地層可能改變性能；Wong 為共同作者，不能視為完全獨立團隊。 |
+| P45<br>**Da Qing Liu** | [An Extremely Low-Profile Wideband MIMO Antenna for 5G Smartphones](https://doi.org/10.1109/TAP.2019.2908261) | 非 Wong 團隊，厚度接近，但八埠 AMC，列補充比較。 八埠且 AMC 結構不同；輻射效率不能當成總效率。 |
+| P46<br>**Kin-Lu Wong** | [Wideband Low-Profile Eight-Port Eight-Wave Annular-Ring Patch Antenna Based on Using Eight Dual-Shorted Dual-Resonant Ring Sectors for 8 × 8 MIMO Mobile Devices](https://doi.org/10.1109/ACCESS.2022.3232606) | 上中頻相近，但八埠，補充比較。 八埠環形模組不同於四埠方形貼片，不能直接混用單埠面積或系統指標。 |
 | P40<br>**Kin-Lu Wong** | [Upper Mid-Band Low-Profile Linear Four-Antenna Module and Its MIMO Performance for 6G Mobile Device Applications](https://github.com/posadawang/thesis-literature/blob/main/01_Research%20Papers/Upper_Mid-Band_Low-Profile_Linear_Four-Antenna_Module_and_Its_MIMO_Performance_for_6G_Mobile_Device_Applications.pdf) | 同為四埠背蓋，但 1 × 4 線型配置與方形四象限結構差異較大；必要時補充。 |
 | P41<br>**Kin-Lu Wong** | [Low-Profile Compact 8-Port MIMO Antenna Module and Its 1 × 2 Array for 6G 16 × 8 Device MIMO Application](https://github.com/posadawang/thesis-literature/blob/main/01_Research%20Papers/Low-Profile_Compact_8-Port_MIMO_Antenna_Module_and_Its_1__2_Array_for_6G_16__8_Device_MIMO_Application.pdf) | 八埠雙極化背蓋模組，埠數不同；不直接比較單埠平均面積與四埠模組。 |
 | P07<br>**Bo Cheng** | [A Wideband Low-Profile Microstrip MIMO Antenna for 5G Mobile Phones](https://github.com/posadawang/thesis-literature/blob/main/01_Research%20Papers/A%20Wideband%20Low-Profile%20Microstrip%20MIMO%20Antenna%20for%205G%20Mobile%20Phones.pdf) | 八單元背蓋微帶，0.787 mm，適合薄型化與效率背景對照，但非四埠模組。 |
@@ -151,6 +178,10 @@ A：核心推薦（15 篇）｜B：輔助引用（16 篇）｜C：備用（8 篇
 
 | 文獻（作者／年份） | 引用原因 | 建議位置 | 原文 |
 |---|---|---|---|
+| **Extremely Low-Profile Four-Antenna Module Covering U6 GHz Band and Its Extreme Receive Antennas-Aided MIMO Application for 6G Mobile Devices**<br>2025 · 6G／極低姿態四埠 · P42<br>**第一作者：Kin-Lu Wong** | 可作上中頻極低姿態四埠的直接比較，探討縮減空氣層高度與接地面配置。 | 文獻回顧、設計原理、2.5 性能比較－主要（1.2.2、1.2.3） | [出版社原文（DOI）](https://doi.org/10.1109/ACCESS.2025.3606909) |
+| **Miniaturized Wideband Four-Antenna Module Based on Dual-Mode PIFA for 5G 4 × 4 MIMO Applications**<br>2021 · 5G／背蓋四埠 PIFA · P43<br>**第一作者：Le Chang** | 非 Wong 團隊的四天線背蓋模組，可比較雙模展頻、小型化及交叉線隔離。 | 文獻回顧、設計原理、2.5 性能比較－主要（1.2.2、1.2.3、1.2.4） | [出版社原文（DOI）](https://doi.org/10.1109/TAP.2021.3069490) |
+| **Low-Profile Wideband Conjoined Open-Slot Antennas Fed by Grounded Coplanar Waveguides for 4 × 4 5G MIMO Operation**<br>2020 · 5G／背蓋四埠開槽 · P44<br>**第一作者：Imee Ristika Rahmi Barani** | 可探討中心圓槽如何同時改善頻寬與解耦，以及低姿態開槽天線的背蓋應用。 | 文獻回顧、設計原理、2.5 性能比較－補充（1.2.2、1.2.3、1.2.4） | [出版社原文（DOI）](https://doi.org/10.1109/TAP.2019.2957967) |
+| **An Extremely Low-Profile Wideband MIMO Antenna for 5G Smartphones**<br>2019 · 5G／AMC 八埠背蓋 · P45<br>**第一作者：Da Qing Liu** | 華為團隊的極低姿態背蓋方案，可比較人工磁導體與多模展頻的替代設計。 | 文獻回顧、設計原理、2.5 性能比較－補充（1.2.2、1.2.3、1.2.4） | [出版社原文（DOI）](https://doi.org/10.1109/TAP.2019.2908261) |
 | **Wideband 4-Port Patch Antenna Module Based Compact 8-Port Two-Module Antenna for 6G Upper Mid-Band 8 × 4 Device MIMO With Enhanced Spectral Efficiency**<br>2024 · Wong et al. · 6G／背蓋四埠寬頻 · P39<br>**第一作者：Kin-Lu Wong** | 直接比較低姿態四埠貼片模組的尺寸、阻抗頻寬與隔離度；可引用短路金屬壁雙模共振及低介電常數空氣層的展頻機制。 | 文獻回顧、設計原理、2.5 性能比較－主要（1.2.2、1.2.3、2.2） | [原文 PDF](01_Research%20Papers/Wideband_4-Port_Patch_Antenna_Module_Based_Compact_8-Port_Two-Module_Antenna_for_6G_Upper_Mid-Band_8__4_Device_MIMO_With_Enhanced_Spectral_Efficiency.pdf) · [DOI](https://doi.org/10.1109/ACCESS.2024.3419549) |
 | **Upper Mid-Band Low-Profile Linear Four-Antenna Module and Its MIMO Performance for 6G Mobile Device Applications**<br>2025 · Wong et al. · 6G／線型四埠 · P40<br>**第一作者：Kin-Lu Wong** | 比較 1 × 4 線型與 2 × 2 四天線配置、180° 與 90° 旋轉排列的差異，可支持背蓋空間配置及降低輻射相關性之討論。 | 文獻回顧、設計原理、2.5 性能比較－補充（1.2.2、1.2.3） | [原文 PDF](01_Research%20Papers/Upper_Mid-Band_Low-Profile_Linear_Four-Antenna_Module_and_Its_MIMO_Performance_for_6G_Mobile_Device_Applications.pdf) · [DOI](https://doi.org/10.1109/ACCESS.2025.3640691) |
 | **Low-Profile Compact 8-Port MIMO Antenna Module and Its 1 × 2 Array for 6G 16 × 8 Device MIMO Application**<br>2023 · Wong et al. · 6G／背蓋八埠雙極化 · P41<br>**第一作者：Kin-Lu Wong** | 支持手機背蓋高密度多埠整合與極多接收天線輔助 MIMO（ERA-aided MIMO）的研究背景；可比較四埠與八埠模組的空間利用及極化多樣性。 | 文獻回顧、設計原理、2.5 性能比較－補充（1.2.1、1.2.2、1.2.3） | [原文 PDF](01_Research%20Papers/Low-Profile_Compact_8-Port_MIMO_Antenna_Module_and_Its_1__2_Array_for_6G_16__8_Device_MIMO_Application.pdf) · [DOI](https://doi.org/10.1109/ACCESS.2023.3338731) |
@@ -171,6 +202,11 @@ A：核心推薦（15 篇）｜B：輔助引用（16 篇）｜C：備用（8 篇
 
 | 文獻（作者／年份） | 引用原因 | 建議位置 | 原文 |
 |---|---|---|---|
+| **Wideband Low-Profile Eight-Port Eight-Wave Annular-Ring Patch Antenna Based on Using Eight Dual-Shorted Dual-Resonant Ring Sectors for 8 × 8 MIMO Mobile Devices**<br>2023 · 上中頻／八埠環形貼片 · P46<br>**第一作者：Kin-Lu Wong** | 補齊 Wong 2024 四埠寬頻文獻 Table 1 的比較來源；可討論短路孔與雙共振。 | 文獻回顧、設計原理、2.5 性能比較－補充（1.2.2、1.2.3、1.2.4） | [出版社原文（DOI）](https://doi.org/10.1109/ACCESS.2022.3232606) |
+| **Integrated Four Low-Profile Shorted Patch Dual-Band WLAN MIMO Antennas for Mobile Device Applications**<br>2021 · WLAN／背蓋四埠短路貼片 · P47<br>**第一作者：Kin-Lu Wong** | 可引用低姿態背蓋配置及共用短路壁的隔離設計。 | 文獻回顧、設計原理（1.2.3、1.2.4） | [出版社原文（DOI）](https://doi.org/10.1109/TAP.2020.3037797) |
+| **4G/5G Multiple Antennas for Future Multi-Mode Smartphone Applications**<br>2016 · 4G／5G 邊框多天線 · P48<br>**第一作者：Yong-Ling Ban** | 適合作 4G/5G 多天線發展與有限邊框空間的歷史背景；可引用中和線解耦。 | 文獻回顧、設計原理（1.2.1、1.2.4） | [出版社原文（DOI）](https://doi.org/10.1109/ACCESS.2016.2582786) |
+| **Design of a Twelve-Port MIMO Antenna System for Multi-Mode 4G/5G Smartphone Applications Based on Characteristic Mode Analysis**<br>2020 · 4G／5G 十二埠／CMA · P49<br>**第一作者：Jian Dong** | 可說明手機多頻多埠整合與特徵模態分析如何輔助天線設計。 | 文獻回顧、設計原理（1.2.1、1.2.2、1.2.4） | [出版社原文（DOI）](https://doi.org/10.1109/ACCESS.2020.2994068) |
+| **Modified U-Shaped Resonator as Decoupling Structure in MIMO Antenna**<br>2020 · 隔離／U 形共振器 · P50<br>**第一作者：Amjad Iqbal** | 可作共振式解耦與等效電路的理論參考，對照地層槽隔離設計。 | 文獻回顧、設計原理（1.2.4） | [出版社原文（DOI）](https://doi.org/10.3390/electronics9081321) |
 | **A Patch MIMO Antenna With High Isolation Using Extended Fence Strip**<br>2025 · Li et al. · 隔離／金屬柵欄 · P04<br>**第一作者：Jian-Feng Li** | 比較金屬柵欄抑制近場及表面波耦合的替代技術。 | 設計原理、文獻回顧 | [原文 PDF](01_Research%20Papers/A%20Patch%20MIMO%20Antenna%20With%20High%20Isolation%20Using%20Extended%20Fence%20Strip.pdf) · [DOI](https://doi.org/10.1109/LAWP.2025.3574562) |
 | **Efficiency Analysis of Parasitic Common and Differential Modes for Ultrathin Circularly Polarized Microstrip Antenna**<br>2025 · Hu et al. · 效率理論 · P17<br>**第一作者：Mingzhe Hu** | 低姿態展頻時應同時觀察效率，不可只看反射係數；適合結果討論中的限制。 | 效率理論、結果討論 | [原文 PDF](01_Research%20Papers/Efficiency%20Analysis%20of%20Parasitic%20Common%20and%20Differential%20Modes%20for%20Ultrathin%20Circularly%20Polarized%20Microstrip%20Antenna.pdf) · [DOI](https://doi.org/10.1109/TAP.2025.3526902) |
 | **An Eight Element Wideband DGS MIMO Antenna System for 5G Handheld Devices**<br>2024 · Abdullah et al. · DGS／邊框 · P08<br>**第一作者：Mujeeb Abdullah** | 說明缺陷地結構與多槽能調整共振及抑制耦合，適合地層設計相關回顧。 | 文獻回顧、設計原理 | [原文 PDF](01_Research%20Papers/An%20Eight%20Element%20Wideband%20DGS%20MIMO%20Antenna%20System%20for%205G%20Handheld%20Devices.pdf) · [DOI](https://doi.org/10.1109/ACCESS.2024.3467060) |
@@ -202,6 +238,141 @@ A：核心推薦（15 篇）｜B：輔助引用（16 篇）｜C：備用（8 篇
 | **Frequency-Reconfigurable Microstrip Patch-Slot Antenna**<br>2013 · Majid et al. · 可重構／槽 · P20<br>**第一作者：Huda A. Majid** | 若討論主動調諧的未來工作，或槽長影響共振的例子，可引用。 | 延伸方向（備用） | [原文 PDF](01_Research%20Papers/Frequency-Reconfigurable%20Microstrip%20Patch-Slot%20Antenna.pdf) · [DOI](https://doi.org/10.1109/LAWP.2013.2245293) |
 
 ## 逐篇研究成果與引用注意事項
+
+### Extremely Low-Profile Four-Antenna Module Covering U6 GHz Band and Its Extreme Receive Antennas-Aided MIMO Application for 6G Mobile Devices
+
+2025 · 6G／極低姿態四埠 · P42
+
+**第一作者：Kin-Lu Wong**
+
+[出版社原文（DOI）](https://doi.org/10.1109/ACCESS.2025.3606909)（未上傳 PDF）
+
+- **引用原因／建議用途：** 可作上中頻極低姿態四埠的直接比較，探討縮減空氣層高度與接地面配置。
+- **建議引用位置：** 文獻回顧、設計原理、2.5 性能比較－主要（1.2.2、1.2.3）
+- **性能比較分類：** 2.5 性能比較－主要。與現有四埠上中頻模組直接相關，尤其適合比較厚度；不因同作者而排除。
+- **原文依據與研究成果：** 四埠模組厚 0.5 mm，輻射區 27.3 × 27.3 mm²，地板 32 × 32 mm²，目標頻帶 6.425–7.125 GHz；三模組構成十二接收天線，ERA 系統實測頻譜效率最高約 37 bps/Hz。
+- **原文位置（PDF 頁碼）：** 1–4；Table 1、模組結構
+- 引用注意：37 bps/Hz 為系統層級結果；目標頻帶與實際阻抗頻寬分開。
+
+### Miniaturized Wideband Four-Antenna Module Based on Dual-Mode PIFA for 5G 4 × 4 MIMO Applications
+
+2021 · 5G／背蓋四埠 PIFA · P43
+
+**第一作者：Le Chang**
+
+[出版社原文（DOI）](https://doi.org/10.1109/TAP.2021.3069490)（未上傳 PDF）
+
+- **引用原因／建議用途：** 非 Wong 團隊的四天線背蓋模組，可比較雙模展頻、小型化及交叉線隔離。
+- **建議引用位置：** 文獻回顧、設計原理、2.5 性能比較－主要（1.2.2、1.2.3、1.2.4）
+- **性能比較分類：** 2.5 性能比較－主要。非 Wong 團隊、背蓋四埠，適合主要比較。
+- **原文依據與研究成果：** 圓形模組直徑 30.6 mm、高 2 mm；四個雙模 PIFA。實測 −6 dB 涵蓋 3.3–4.2 GHz，隔離 >9.7 dB，平均總效率 36–40%，ECC <0.5。
+- **原文位置（PDF 頁碼）：** 1–3；Table I、結構
+- 引用注意：圓形直徑不可直接與方形邊長比較；5G 較低頻帶須標示電氣尺寸。
+
+### Low-Profile Wideband Conjoined Open-Slot Antennas Fed by Grounded Coplanar Waveguides for 4 × 4 5G MIMO Operation
+
+2020 · 5G／背蓋四埠開槽 · P44
+
+**第一作者：Imee Ristika Rahmi Barani**
+
+[出版社原文（DOI）](https://doi.org/10.1109/TAP.2019.2957967)（未上傳 PDF）
+
+- **引用原因／建議用途：** 可探討中心圓槽如何同時改善頻寬與解耦，以及低姿態開槽天線的背蓋應用。
+- **建議引用位置：** 文獻回顧、設計原理、2.5 性能比較－補充（1.2.2、1.2.3、1.2.4）
+- **性能比較分類：** 2.5 性能比較－補充。四埠背蓋相關，但開槽與地板配置有差異，列補充。
+- **原文依據與研究成果：** 四個 GCPW 饋入開槽天線組成十字形，42 × 42 mm²、高 1 mm，3.3–4.2 GHz（約 24%），效率 >40%。中心圓槽促進展頻與隔離。
+- **原文位置（PDF 頁碼）：** 1–3；結構及表面電流
+- 引用注意：開槽輻射形式與貼片不同，整合大接地層可能改變性能；Wong 為共同作者，不能視為完全獨立團隊。
+
+### An Extremely Low-Profile Wideband MIMO Antenna for 5G Smartphones
+
+2019 · 5G／AMC 八埠背蓋 · P45
+
+**第一作者：Da Qing Liu**
+
+[出版社原文（DOI）](https://doi.org/10.1109/TAP.2019.2908261)（未上傳 PDF）
+
+- **引用原因／建議用途：** 華為團隊的極低姿態背蓋方案，可比較人工磁導體與多模展頻的替代設計。
+- **建議引用位置：** 文獻回顧、設計原理、2.5 性能比較－補充（1.2.2、1.2.3、1.2.4）
+- **性能比較分類：** 2.5 性能比較－補充。非 Wong 團隊，厚度接近，但八埠 AMC，列補充比較。
+- **原文依據與研究成果：** 八個 IFA 搭配 AMC 接地結構，厚 0.97 mm，3.4–3.8 GHz（原文約 12%），輻射效率 >50%、隔離 >10 dB、ECC <0.2。
+- **原文位置（PDF 頁碼）：** 1–4；AMC 工作原理
+- 引用注意：八埠且 AMC 結構不同；輻射效率不能當成總效率。
+
+### Wideband Low-Profile Eight-Port Eight-Wave Annular-Ring Patch Antenna Based on Using Eight Dual-Shorted Dual-Resonant Ring Sectors for 8 × 8 MIMO Mobile Devices
+
+2023 · 上中頻／八埠環形貼片 · P46
+
+**第一作者：Kin-Lu Wong**
+
+[出版社原文（DOI）](https://doi.org/10.1109/ACCESS.2022.3232606)（未上傳 PDF）
+
+- **引用原因／建議用途：** 補齊 Wong 2024 四埠寬頻文獻 Table 1 的比較來源；可討論短路孔與雙共振。
+- **建議引用位置：** 文獻回顧、設計原理、2.5 性能比較－補充（1.2.2、1.2.3、1.2.4）
+- **性能比較分類：** 2.5 性能比較－補充。上中頻相近，但八埠，補充比較。
+- **原文依據與研究成果：** 環形貼片外徑 46 mm、高 1.4 mm，八個雙共振扇形；5.9–7.2 GHz（約 20%，3:1 VSWR）。16 個短路孔形成近似圓形短路壁以抑制耦合。
+- **原文位置（PDF 頁碼）：** 1–4；圖 1–2
+- 引用注意：八埠環形模組不同於四埠方形貼片，不能直接混用單埠面積或系統指標。
+
+### Integrated Four Low-Profile Shorted Patch Dual-Band WLAN MIMO Antennas for Mobile Device Applications
+
+2021 · WLAN／背蓋四埠短路貼片 · P47
+
+**第一作者：Kin-Lu Wong**
+
+[出版社原文（DOI）](https://doi.org/10.1109/TAP.2020.3037797)（未上傳 PDF）
+
+- **引用原因／建議用途：** 可引用低姿態背蓋配置及共用短路壁的隔離設計。
+- **建議引用位置：** 文獻回顧、設計原理（1.2.3、1.2.4）
+- **性能比較分類：** 不列入性能比較。僅作背蓋與解耦設計參考，不列主要或補充性能表。
+- **原文依據與研究成果：** 四個雙頻短路貼片整合成 66 × 66 mm² 方環，高 1 mm；涵蓋 2.4 GHz（2.400–2.484 GHz）及 5.8 GHz（5.725–5.875 GHz）WLAN，ECC <0.1。
+- **原文位置（PDF 頁碼）：** 1–3；圖 1
+- 引用注意：雙頻 WLAN 與連續 5G／6G 寬頻不同，不能把兩段頻寬視為連續。
+
+### 4G/5G Multiple Antennas for Future Multi-Mode Smartphone Applications
+
+2016 · 4G／5G 邊框多天線 · P48
+
+**第一作者：Yong-Ling Ban**
+
+[出版社原文（DOI）](https://doi.org/10.1109/ACCESS.2016.2582786)（未上傳 PDF）
+
+- **引用原因／建議用途：** 適合作 4G/5G 多天線發展與有限邊框空間的歷史背景；可引用中和線解耦。
+- **建議引用位置：** 文獻回顧、設計原理（1.2.1、1.2.4）
+- **性能比較分類：** 不列入性能比較。僅供背景及隔離原理，不列性能比較。
+- **原文依據與研究成果：** 4G 雙天線模組加 5G 八天線模組，5G 涵蓋 3.4–3.6 GHz；8 × 8 MIMO 的遍歷通道容量約 40 b/s/Hz。
+- **原文位置（PDF 頁碼）：** 1–4；天線配置與隔離
+- 引用注意：通道容量與量測頻譜效率並非同一指標；邊框八埠非背蓋四埠。
+
+### Design of a Twelve-Port MIMO Antenna System for Multi-Mode 4G/5G Smartphone Applications Based on Characteristic Mode Analysis
+
+2020 · 4G／5G 十二埠／CMA · P49
+
+**第一作者：Jian Dong**
+
+[出版社原文（DOI）](https://doi.org/10.1109/ACCESS.2020.2994068)（未上傳 PDF）
+
+- **引用原因／建議用途：** 可說明手機多頻多埠整合與特徵模態分析如何輔助天線設計。
+- **建議引用位置：** 文獻回顧、設計原理（1.2.1、1.2.2、1.2.4）
+- **性能比較分類：** 不列入性能比較。供手機多天線及設計理論引用。
+- **原文依據與研究成果：** 2 埠 4G 模組及 10 埠 5G 單極天線模組；5G 阻抗頻帶 3.31–3.70、4.46–5.40 GHz，ECC <0.5。
+- **原文位置（PDF 頁碼）：** 1–3；圖 1、CMA
+- 引用注意：十個 5G 天線位於長側邊，雙頻非連續寬頻；不能與四埠背蓋直接比較。
+
+### Modified U-Shaped Resonator as Decoupling Structure in MIMO Antenna
+
+2020 · 隔離／U 形共振器 · P50
+
+**第一作者：Amjad Iqbal**
+
+[出版社原文（DOI）](https://doi.org/10.3390/electronics9081321)（未上傳 PDF）
+
+- **引用原因／建議用途：** 可作共振式解耦與等效電路的理論參考，對照地層槽隔離設計。
+- **建議引用位置：** 文獻回顧、設計原理（1.2.4）
+- **性能比較分類：** 不列入性能比較。僅作隔離技術文獻，不列性能比較。
+- **原文依據與研究成果：** 兩個 5.4 GHz 輻射單元邊緣間距 5.82 mm；加入改良 U 形共振器後互耦約 −23 dB，原文並以等效電路分析。
+- **原文位置（PDF 頁碼）：** 1–4；共振器、等效電路
+- 引用注意：二埠窄頻解耦案例，不代表四埠背蓋的寬頻隔離。
 
 ### Wideband 4-Port Patch Antenna Module Based Compact 8-Port Two-Module Antenna for 6G Upper Mid-Band 8 × 4 Device MIMO With Enhanced Spectral Efficiency
 
